@@ -3,7 +3,7 @@
     "@vocab": "http://schema.nuget.org/schema#",
     "@base": "https://api.nuget.org/v3/registration5-gz-semver2/"
   },
-  "totalHits": 572224,
+  "totalHits": 572903,
   "data": [
     {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/newtonsoft.json/index.json",
@@ -30208,569 +30208,6 @@
       "vulnerabilities": []
     },
     {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/index.json",
-      "id": "Swashbuckle.AspNetCore.Swagger",
-      "version": "11.0.1",
-      "description": "Middleware to expose Swagger JSON endpoints from APIs built on ASP.NET Core",
-      "summary": "",
-      "title": "Swashbuckle.AspNetCore.Swagger",
-      "licenseUrl": "https://www.nuget.org/packages/Swashbuckle.AspNetCore.Swagger/11.0.1/license",
-      "projectUrl": "https://github.com/domaindrivendev/Swashbuckle.AspNetCore",
-      "tags": [
-        "swagger",
-        "openapi",
-        "documentation",
-        "discovery",
-        "help",
-        "webapi",
-        "aspnet",
-        "aspnetcore"
-      ],
-      "authors": [
-        "domaindrivendev"
-      ],
-      "owners": [
-        "domaindrivendev"
-      ],
-      "totalDownloads": 1662455384,
-      "verified": false,
-      "packageTypes": [
-        {
-          "name": "Dependency"
-        }
-      ],
-      "versions": [
-        {
-          "version": "1.0.0-rc1",
-          "downloads": 215449,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0-rc1.json"
-        },
-        {
-          "version": "1.0.0-rc2",
-          "downloads": 11273,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0-rc2.json"
-        },
-        {
-          "version": "1.0.0-rc3",
-          "downloads": 234289,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0-rc3.json"
-        },
-        {
-          "version": "1.0.0",
-          "downloads": 6972859,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0.json"
-        },
-        {
-          "version": "1.1.0",
-          "downloads": 4898622,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.1.0.json"
-        },
-        {
-          "version": "1.2.0",
-          "downloads": 438550,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.2.0.json"
-        },
-        {
-          "version": "2.0.0",
-          "downloads": 244383,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.0.0.json"
-        },
-        {
-          "version": "2.1.0",
-          "downloads": 831689,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.1.0.json"
-        },
-        {
-          "version": "2.2.0",
-          "downloads": 434745,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.2.0.json"
-        },
-        {
-          "version": "2.3.0",
-          "downloads": 1392028,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.3.0.json"
-        },
-        {
-          "version": "2.4.0",
-          "downloads": 3460221,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.4.0.json"
-        },
-        {
-          "version": "2.5.0",
-          "downloads": 3234902,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.5.0.json"
-        },
-        {
-          "version": "3.0.0",
-          "downloads": 13187210,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/3.0.0.json"
-        },
-        {
-          "version": "4.0.0",
-          "downloads": 822451,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/4.0.0.json"
-        },
-        {
-          "version": "4.0.1",
-          "downloads": 41779590,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/4.0.1.json"
-        },
-        {
-          "version": "5.0.0-beta",
-          "downloads": 902715,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-beta.json"
-        },
-        {
-          "version": "5.0.0-rc1",
-          "downloads": 17310,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc1.json"
-        },
-        {
-          "version": "5.0.0-rc2",
-          "downloads": 4387718,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc2.json"
-        },
-        {
-          "version": "5.0.0-rc3",
-          "downloads": 631250,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc3.json"
-        },
-        {
-          "version": "5.0.0-rc4",
-          "downloads": 9195971,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc4.json"
-        },
-        {
-          "version": "5.0.0-rc5",
-          "downloads": 3820570,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc5.json"
-        },
-        {
-          "version": "5.0.0",
-          "downloads": 84049111,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0.json"
-        },
-        {
-          "version": "5.1.0",
-          "downloads": 3663173,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.1.0.json"
-        },
-        {
-          "version": "5.2.0",
-          "downloads": 1588260,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.2.0.json"
-        },
-        {
-          "version": "5.2.1",
-          "downloads": 3843118,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.2.1.json"
-        },
-        {
-          "version": "5.3.0",
-          "downloads": 541323,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.0.json"
-        },
-        {
-          "version": "5.3.1",
-          "downloads": 6193035,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.1.json"
-        },
-        {
-          "version": "5.3.2",
-          "downloads": 6836846,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.2.json"
-        },
-        {
-          "version": "5.3.3",
-          "downloads": 3684590,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.3.json"
-        },
-        {
-          "version": "5.4.0",
-          "downloads": 898065,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.4.0.json"
-        },
-        {
-          "version": "5.4.1",
-          "downloads": 20882489,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.4.1.json"
-        },
-        {
-          "version": "5.5.0",
-          "downloads": 5564331,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.5.0.json"
-        },
-        {
-          "version": "5.5.1",
-          "downloads": 29870775,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.5.1.json"
-        },
-        {
-          "version": "5.6.1",
-          "downloads": 3081362,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.6.1.json"
-        },
-        {
-          "version": "5.6.2",
-          "downloads": 852312,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.6.2.json"
-        },
-        {
-          "version": "5.6.3",
-          "downloads": 75038220,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.6.3.json"
-        },
-        {
-          "version": "6.0.0",
-          "downloads": 4186981,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.0.json"
-        },
-        {
-          "version": "6.0.1",
-          "downloads": 344862,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.1.json"
-        },
-        {
-          "version": "6.0.2",
-          "downloads": 5122541,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.2.json"
-        },
-        {
-          "version": "6.0.3",
-          "downloads": 218155,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.3.json"
-        },
-        {
-          "version": "6.0.4",
-          "downloads": 785073,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.4.json"
-        },
-        {
-          "version": "6.0.5",
-          "downloads": 841093,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.5.json"
-        },
-        {
-          "version": "6.0.6",
-          "downloads": 163605,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.6.json"
-        },
-        {
-          "version": "6.0.7",
-          "downloads": 6908805,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.7.json"
-        },
-        {
-          "version": "6.1.0",
-          "downloads": 4783806,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.0.json"
-        },
-        {
-          "version": "6.1.1",
-          "downloads": 8685468,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.1.json"
-        },
-        {
-          "version": "6.1.2",
-          "downloads": 3231000,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.2.json"
-        },
-        {
-          "version": "6.1.3",
-          "downloads": 3713918,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.3.json"
-        },
-        {
-          "version": "6.1.4",
-          "downloads": 29285428,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.4.json"
-        },
-        {
-          "version": "6.1.5",
-          "downloads": 9195726,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.5.json"
-        },
-        {
-          "version": "6.2.0",
-          "downloads": 160642,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.0.json"
-        },
-        {
-          "version": "6.2.1",
-          "downloads": 7832782,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.1.json"
-        },
-        {
-          "version": "6.2.2",
-          "downloads": 9706491,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.2.json"
-        },
-        {
-          "version": "6.2.3",
-          "downloads": 106438779,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.3.json"
-        },
-        {
-          "version": "6.3.0",
-          "downloads": 48492974,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.3.0.json"
-        },
-        {
-          "version": "6.3.1",
-          "downloads": 42290294,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.3.1.json"
-        },
-        {
-          "version": "6.4.0",
-          "downloads": 140456294,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.4.0.json"
-        },
-        {
-          "version": "6.5.0",
-          "downloads": 282585053,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.5.0.json"
-        },
-        {
-          "version": "6.6.0-preview.322",
-          "downloads": 4326,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.6.0-preview.322.json"
-        },
-        {
-          "version": "6.6.1",
-          "downloads": 6399693,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.6.1.json"
-        },
-        {
-          "version": "6.6.2",
-          "downloads": 87966172,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.6.2.json"
-        },
-        {
-          "version": "6.7.0",
-          "downloads": 11149798,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.0.json"
-        },
-        {
-          "version": "6.7.1",
-          "downloads": 6858538,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.1.json"
-        },
-        {
-          "version": "6.7.2",
-          "downloads": 758016,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.2.json"
-        },
-        {
-          "version": "6.7.3",
-          "downloads": 23809385,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.3.json"
-        },
-        {
-          "version": "6.8.0",
-          "downloads": 5665979,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.8.0.json"
-        },
-        {
-          "version": "6.8.1",
-          "downloads": 15769591,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.8.1.json"
-        },
-        {
-          "version": "6.9.0",
-          "downloads": 52194467,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.9.0.json"
-        },
-        {
-          "version": "7.0.0",
-          "downloads": 14086467,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.0.0.json"
-        },
-        {
-          "version": "7.1.0",
-          "downloads": 12442179,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.1.0.json"
-        },
-        {
-          "version": "7.2.0",
-          "downloads": 53941259,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.2.0.json"
-        },
-        {
-          "version": "7.3.0",
-          "downloads": 1633786,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.3.0.json"
-        },
-        {
-          "version": "7.3.1",
-          "downloads": 13842571,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.3.1.json"
-        },
-        {
-          "version": "7.3.2",
-          "downloads": 10002315,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.3.2.json"
-        },
-        {
-          "version": "8.0.0",
-          "downloads": 10529449,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.0.0.json"
-        },
-        {
-          "version": "8.1.0",
-          "downloads": 6680344,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.0.json"
-        },
-        {
-          "version": "8.1.1",
-          "downloads": 25569046,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.1.json"
-        },
-        {
-          "version": "8.1.2",
-          "downloads": 4912706,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.2.json"
-        },
-        {
-          "version": "8.1.3",
-          "downloads": 707597,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.3.json"
-        },
-        {
-          "version": "8.1.4",
-          "downloads": 21322453,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.4.json"
-        },
-        {
-          "version": "9.0.0",
-          "downloads": 416646,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.0.json"
-        },
-        {
-          "version": "9.0.1",
-          "downloads": 9269685,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.1.json"
-        },
-        {
-          "version": "9.0.2",
-          "downloads": 121049,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.2.json"
-        },
-        {
-          "version": "9.0.3",
-          "downloads": 17393181,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.3.json"
-        },
-        {
-          "version": "9.0.4",
-          "downloads": 11890584,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.4.json"
-        },
-        {
-          "version": "9.0.5",
-          "downloads": 1860104,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.5.json"
-        },
-        {
-          "version": "9.0.6",
-          "downloads": 30284119,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.6.json"
-        },
-        {
-          "version": "10.0.0",
-          "downloads": 5023286,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.0.0.json"
-        },
-        {
-          "version": "10.0.1",
-          "downloads": 11291223,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.0.1.json"
-        },
-        {
-          "version": "10.1.0",
-          "downloads": 13068803,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.0.json"
-        },
-        {
-          "version": "10.1.1",
-          "downloads": 1750503,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.1.json"
-        },
-        {
-          "version": "10.1.2",
-          "downloads": 3114943,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.2.json"
-        },
-        {
-          "version": "10.1.3",
-          "downloads": 1288590,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.3.json"
-        },
-        {
-          "version": "10.1.4",
-          "downloads": 7705970,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.4.json"
-        },
-        {
-          "version": "10.1.5",
-          "downloads": 6197902,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.5.json"
-        },
-        {
-          "version": "10.1.6",
-          "downloads": 558045,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.6.json"
-        },
-        {
-          "version": "10.1.7",
-          "downloads": 24357684,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.7.json"
-        },
-        {
-          "version": "10.2.0",
-          "downloads": 337553,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.0.json"
-        },
-        {
-          "version": "10.2.1",
-          "downloads": 7794498,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.1.json"
-        },
-        {
-          "version": "10.2.2",
-          "downloads": 824902,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.2.json"
-        },
-        {
-          "version": "10.2.3",
-          "downloads": 44838395,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.3.json"
-        },
-        {
-          "version": "10.3.0",
-          "downloads": 3636612,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.3.0.json"
-        },
-        {
-          "version": "10.3.1",
-          "downloads": 7433598,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.3.1.json"
-        },
-        {
-          "version": "11.0.0",
-          "downloads": 305814,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/11.0.0.json"
-        },
-        {
-          "version": "11.0.1",
-          "downloads": 1938813,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/11.0.1.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/google.protobuf/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/google.protobuf/index.json",
@@ -31839,6 +31276,569 @@
           "version": "3.37.0-rc3",
           "downloads": 1086,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/google.protobuf/3.37.0-rc3.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/index.json",
+      "id": "Swashbuckle.AspNetCore.Swagger",
+      "version": "11.0.1",
+      "description": "Middleware to expose Swagger JSON endpoints from APIs built on ASP.NET Core",
+      "summary": "",
+      "title": "Swashbuckle.AspNetCore.Swagger",
+      "licenseUrl": "https://www.nuget.org/packages/Swashbuckle.AspNetCore.Swagger/11.0.1/license",
+      "projectUrl": "https://github.com/domaindrivendev/Swashbuckle.AspNetCore",
+      "tags": [
+        "swagger",
+        "openapi",
+        "documentation",
+        "discovery",
+        "help",
+        "webapi",
+        "aspnet",
+        "aspnetcore"
+      ],
+      "authors": [
+        "domaindrivendev"
+      ],
+      "owners": [
+        "domaindrivendev"
+      ],
+      "totalDownloads": 1662455384,
+      "verified": false,
+      "packageTypes": [
+        {
+          "name": "Dependency"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0-rc1",
+          "downloads": 215449,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0-rc1.json"
+        },
+        {
+          "version": "1.0.0-rc2",
+          "downloads": 11273,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0-rc2.json"
+        },
+        {
+          "version": "1.0.0-rc3",
+          "downloads": 234289,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0-rc3.json"
+        },
+        {
+          "version": "1.0.0",
+          "downloads": 6972859,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.0.0.json"
+        },
+        {
+          "version": "1.1.0",
+          "downloads": 4898622,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.1.0.json"
+        },
+        {
+          "version": "1.2.0",
+          "downloads": 438550,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/1.2.0.json"
+        },
+        {
+          "version": "2.0.0",
+          "downloads": 244383,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.0.0.json"
+        },
+        {
+          "version": "2.1.0",
+          "downloads": 831689,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.1.0.json"
+        },
+        {
+          "version": "2.2.0",
+          "downloads": 434745,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.2.0.json"
+        },
+        {
+          "version": "2.3.0",
+          "downloads": 1392028,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.3.0.json"
+        },
+        {
+          "version": "2.4.0",
+          "downloads": 3460221,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.4.0.json"
+        },
+        {
+          "version": "2.5.0",
+          "downloads": 3234902,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/2.5.0.json"
+        },
+        {
+          "version": "3.0.0",
+          "downloads": 13187210,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/3.0.0.json"
+        },
+        {
+          "version": "4.0.0",
+          "downloads": 822451,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/4.0.0.json"
+        },
+        {
+          "version": "4.0.1",
+          "downloads": 41779590,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/4.0.1.json"
+        },
+        {
+          "version": "5.0.0-beta",
+          "downloads": 902715,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-beta.json"
+        },
+        {
+          "version": "5.0.0-rc1",
+          "downloads": 17310,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc1.json"
+        },
+        {
+          "version": "5.0.0-rc2",
+          "downloads": 4387718,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc2.json"
+        },
+        {
+          "version": "5.0.0-rc3",
+          "downloads": 631250,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc3.json"
+        },
+        {
+          "version": "5.0.0-rc4",
+          "downloads": 9195971,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc4.json"
+        },
+        {
+          "version": "5.0.0-rc5",
+          "downloads": 3820570,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0-rc5.json"
+        },
+        {
+          "version": "5.0.0",
+          "downloads": 84049111,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.0.0.json"
+        },
+        {
+          "version": "5.1.0",
+          "downloads": 3663173,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.1.0.json"
+        },
+        {
+          "version": "5.2.0",
+          "downloads": 1588260,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.2.0.json"
+        },
+        {
+          "version": "5.2.1",
+          "downloads": 3843118,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.2.1.json"
+        },
+        {
+          "version": "5.3.0",
+          "downloads": 541323,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.0.json"
+        },
+        {
+          "version": "5.3.1",
+          "downloads": 6193035,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.1.json"
+        },
+        {
+          "version": "5.3.2",
+          "downloads": 6836846,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.2.json"
+        },
+        {
+          "version": "5.3.3",
+          "downloads": 3684590,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.3.3.json"
+        },
+        {
+          "version": "5.4.0",
+          "downloads": 898065,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.4.0.json"
+        },
+        {
+          "version": "5.4.1",
+          "downloads": 20882489,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.4.1.json"
+        },
+        {
+          "version": "5.5.0",
+          "downloads": 5564331,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.5.0.json"
+        },
+        {
+          "version": "5.5.1",
+          "downloads": 29870775,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.5.1.json"
+        },
+        {
+          "version": "5.6.1",
+          "downloads": 3081362,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.6.1.json"
+        },
+        {
+          "version": "5.6.2",
+          "downloads": 852312,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.6.2.json"
+        },
+        {
+          "version": "5.6.3",
+          "downloads": 75038220,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/5.6.3.json"
+        },
+        {
+          "version": "6.0.0",
+          "downloads": 4186981,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.0.json"
+        },
+        {
+          "version": "6.0.1",
+          "downloads": 344862,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.1.json"
+        },
+        {
+          "version": "6.0.2",
+          "downloads": 5122541,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.2.json"
+        },
+        {
+          "version": "6.0.3",
+          "downloads": 218155,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.3.json"
+        },
+        {
+          "version": "6.0.4",
+          "downloads": 785073,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.4.json"
+        },
+        {
+          "version": "6.0.5",
+          "downloads": 841093,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.5.json"
+        },
+        {
+          "version": "6.0.6",
+          "downloads": 163605,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.6.json"
+        },
+        {
+          "version": "6.0.7",
+          "downloads": 6908805,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.0.7.json"
+        },
+        {
+          "version": "6.1.0",
+          "downloads": 4783806,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.0.json"
+        },
+        {
+          "version": "6.1.1",
+          "downloads": 8685468,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.1.json"
+        },
+        {
+          "version": "6.1.2",
+          "downloads": 3231000,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.2.json"
+        },
+        {
+          "version": "6.1.3",
+          "downloads": 3713918,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.3.json"
+        },
+        {
+          "version": "6.1.4",
+          "downloads": 29285428,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.4.json"
+        },
+        {
+          "version": "6.1.5",
+          "downloads": 9195726,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.1.5.json"
+        },
+        {
+          "version": "6.2.0",
+          "downloads": 160642,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.0.json"
+        },
+        {
+          "version": "6.2.1",
+          "downloads": 7832782,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.1.json"
+        },
+        {
+          "version": "6.2.2",
+          "downloads": 9706491,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.2.json"
+        },
+        {
+          "version": "6.2.3",
+          "downloads": 106438779,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.2.3.json"
+        },
+        {
+          "version": "6.3.0",
+          "downloads": 48492974,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.3.0.json"
+        },
+        {
+          "version": "6.3.1",
+          "downloads": 42290294,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.3.1.json"
+        },
+        {
+          "version": "6.4.0",
+          "downloads": 140456294,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.4.0.json"
+        },
+        {
+          "version": "6.5.0",
+          "downloads": 282585053,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.5.0.json"
+        },
+        {
+          "version": "6.6.0-preview.322",
+          "downloads": 4326,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.6.0-preview.322.json"
+        },
+        {
+          "version": "6.6.1",
+          "downloads": 6399693,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.6.1.json"
+        },
+        {
+          "version": "6.6.2",
+          "downloads": 87966172,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.6.2.json"
+        },
+        {
+          "version": "6.7.0",
+          "downloads": 11149798,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.0.json"
+        },
+        {
+          "version": "6.7.1",
+          "downloads": 6858538,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.1.json"
+        },
+        {
+          "version": "6.7.2",
+          "downloads": 758016,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.2.json"
+        },
+        {
+          "version": "6.7.3",
+          "downloads": 23809385,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.7.3.json"
+        },
+        {
+          "version": "6.8.0",
+          "downloads": 5665979,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.8.0.json"
+        },
+        {
+          "version": "6.8.1",
+          "downloads": 15769591,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.8.1.json"
+        },
+        {
+          "version": "6.9.0",
+          "downloads": 52194467,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/6.9.0.json"
+        },
+        {
+          "version": "7.0.0",
+          "downloads": 14086467,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.0.0.json"
+        },
+        {
+          "version": "7.1.0",
+          "downloads": 12442179,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.1.0.json"
+        },
+        {
+          "version": "7.2.0",
+          "downloads": 53941259,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.2.0.json"
+        },
+        {
+          "version": "7.3.0",
+          "downloads": 1633786,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.3.0.json"
+        },
+        {
+          "version": "7.3.1",
+          "downloads": 13842571,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.3.1.json"
+        },
+        {
+          "version": "7.3.2",
+          "downloads": 10002315,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/7.3.2.json"
+        },
+        {
+          "version": "8.0.0",
+          "downloads": 10529449,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.0.0.json"
+        },
+        {
+          "version": "8.1.0",
+          "downloads": 6680344,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.0.json"
+        },
+        {
+          "version": "8.1.1",
+          "downloads": 25569046,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.1.json"
+        },
+        {
+          "version": "8.1.2",
+          "downloads": 4912706,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.2.json"
+        },
+        {
+          "version": "8.1.3",
+          "downloads": 707597,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.3.json"
+        },
+        {
+          "version": "8.1.4",
+          "downloads": 21322453,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/8.1.4.json"
+        },
+        {
+          "version": "9.0.0",
+          "downloads": 416646,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.0.json"
+        },
+        {
+          "version": "9.0.1",
+          "downloads": 9269685,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.1.json"
+        },
+        {
+          "version": "9.0.2",
+          "downloads": 121049,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.2.json"
+        },
+        {
+          "version": "9.0.3",
+          "downloads": 17393181,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.3.json"
+        },
+        {
+          "version": "9.0.4",
+          "downloads": 11890584,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.4.json"
+        },
+        {
+          "version": "9.0.5",
+          "downloads": 1860104,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.5.json"
+        },
+        {
+          "version": "9.0.6",
+          "downloads": 30284119,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/9.0.6.json"
+        },
+        {
+          "version": "10.0.0",
+          "downloads": 5023286,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.0.0.json"
+        },
+        {
+          "version": "10.0.1",
+          "downloads": 11291223,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.0.1.json"
+        },
+        {
+          "version": "10.1.0",
+          "downloads": 13068803,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.0.json"
+        },
+        {
+          "version": "10.1.1",
+          "downloads": 1750503,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.1.json"
+        },
+        {
+          "version": "10.1.2",
+          "downloads": 3114943,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.2.json"
+        },
+        {
+          "version": "10.1.3",
+          "downloads": 1288590,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.3.json"
+        },
+        {
+          "version": "10.1.4",
+          "downloads": 7705970,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.4.json"
+        },
+        {
+          "version": "10.1.5",
+          "downloads": 6197902,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.5.json"
+        },
+        {
+          "version": "10.1.6",
+          "downloads": 558045,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.6.json"
+        },
+        {
+          "version": "10.1.7",
+          "downloads": 24357684,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.1.7.json"
+        },
+        {
+          "version": "10.2.0",
+          "downloads": 337553,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.0.json"
+        },
+        {
+          "version": "10.2.1",
+          "downloads": 7794498,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.1.json"
+        },
+        {
+          "version": "10.2.2",
+          "downloads": 824902,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.2.json"
+        },
+        {
+          "version": "10.2.3",
+          "downloads": 44838395,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.2.3.json"
+        },
+        {
+          "version": "10.3.0",
+          "downloads": 3636612,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.3.0.json"
+        },
+        {
+          "version": "10.3.1",
+          "downloads": 7433598,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/10.3.1.json"
+        },
+        {
+          "version": "11.0.0",
+          "downloads": 305814,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/11.0.0.json"
+        },
+        {
+          "version": "11.0.1",
+          "downloads": 1938813,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/swashbuckle.aspnetcore.swagger/11.0.1.json"
         }
       ],
       "vulnerabilities": []
@@ -49561,519 +49561,6 @@
       "vulnerabilities": []
     },
     {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/index.json",
-      "id": "OpenTelemetry.Api",
-      "version": "1.22.0-rc.1",
-      "description": "OpenTelemetry .NET API",
-      "summary": "",
-      "title": "OpenTelemetry.Api",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/opentelemetry.api/1.22.0-rc.1/icon",
-      "licenseUrl": "https://www.nuget.org/packages/OpenTelemetry.Api/1.22.0-rc.1/license",
-      "projectUrl": "https://opentelemetry.io/",
-      "tags": [
-        "Observability",
-        "OpenTelemetry",
-        "Monitoring",
-        "Telemetry",
-        "Tracing",
-        "Metrics",
-        "Logging"
-      ],
-      "authors": [
-        "OpenTelemetry Authors"
-      ],
-      "owners": [
-        "OpenTelemetry"
-      ],
-      "totalDownloads": 1037376187,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "Dependency"
-        }
-      ],
-      "versions": [
-        {
-          "version": "0.2.0-alpha.100",
-          "downloads": 253457,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.100.json"
-        },
-        {
-          "version": "0.2.0-alpha.179",
-          "downloads": 191344,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.179.json"
-        },
-        {
-          "version": "0.2.0-alpha.220",
-          "downloads": 445427,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.220.json"
-        },
-        {
-          "version": "0.2.0-alpha.275",
-          "downloads": 272106,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.275.json"
-        },
-        {
-          "version": "0.3.0-beta.1",
-          "downloads": 6359,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.3.0-beta.1.json"
-        },
-        {
-          "version": "0.4.0-beta.2",
-          "downloads": 152845,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.4.0-beta.2.json"
-        },
-        {
-          "version": "0.5.0-beta.2",
-          "downloads": 20596,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.5.0-beta.2.json"
-        },
-        {
-          "version": "0.6.0-beta.1",
-          "downloads": 325403,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.6.0-beta.1.json"
-        },
-        {
-          "version": "0.7.0-beta.1",
-          "downloads": 28328,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.7.0-beta.1.json"
-        },
-        {
-          "version": "0.8.0-beta.1",
-          "downloads": 128761,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.8.0-beta.1.json"
-        },
-        {
-          "version": "1.0.0-rc1.1",
-          "downloads": 674536,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc1.1.json"
-        },
-        {
-          "version": "1.0.0-rc2",
-          "downloads": 418139,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc2.json"
-        },
-        {
-          "version": "1.0.0-rc3",
-          "downloads": 34050,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc3.json"
-        },
-        {
-          "version": "1.0.0-rc4",
-          "downloads": 46020,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc4.json"
-        },
-        {
-          "version": "1.0.1",
-          "downloads": 19625596,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.1.json"
-        },
-        {
-          "version": "1.1.0-beta1",
-          "downloads": 2531881,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta1.json"
-        },
-        {
-          "version": "1.1.0-beta2",
-          "downloads": 552130,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta2.json"
-        },
-        {
-          "version": "1.1.0-beta3",
-          "downloads": 239365,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta3.json"
-        },
-        {
-          "version": "1.1.0-beta4",
-          "downloads": 2626141,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta4.json"
-        },
-        {
-          "version": "1.1.0-rc1",
-          "downloads": 364534,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-rc1.json"
-        },
-        {
-          "version": "1.1.0",
-          "downloads": 33903114,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0.json"
-        },
-        {
-          "version": "1.2.0-alpha1",
-          "downloads": 131249,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha1.json"
-        },
-        {
-          "version": "1.2.0-alpha2",
-          "downloads": 96295,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha2.json"
-        },
-        {
-          "version": "1.2.0-alpha3",
-          "downloads": 21671,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha3.json"
-        },
-        {
-          "version": "1.2.0-alpha4",
-          "downloads": 77878,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha4.json"
-        },
-        {
-          "version": "1.2.0-beta1",
-          "downloads": 6205481,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-beta1.json"
-        },
-        {
-          "version": "1.2.0-beta2.1",
-          "downloads": 333789,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-beta2.1.json"
-        },
-        {
-          "version": "1.2.0-rc1",
-          "downloads": 2808955,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc1.json"
-        },
-        {
-          "version": "1.2.0-rc2",
-          "downloads": 3953145,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc2.json"
-        },
-        {
-          "version": "1.2.0-rc3",
-          "downloads": 1817286,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc3.json"
-        },
-        {
-          "version": "1.2.0-rc4",
-          "downloads": 1010340,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc4.json"
-        },
-        {
-          "version": "1.2.0-rc5",
-          "downloads": 970168,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc5.json"
-        },
-        {
-          "version": "1.2.0",
-          "downloads": 8284955,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0.json"
-        },
-        {
-          "version": "1.3.0-beta.1",
-          "downloads": 3147106,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0-beta.1.json"
-        },
-        {
-          "version": "1.3.0-beta.2",
-          "downloads": 280844,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0-beta.2.json"
-        },
-        {
-          "version": "1.3.0-rc.2",
-          "downloads": 1972877,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0-rc.2.json"
-        },
-        {
-          "version": "1.3.0",
-          "downloads": 16118439,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0.json"
-        },
-        {
-          "version": "1.3.1",
-          "downloads": 17281693,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.1.json"
-        },
-        {
-          "version": "1.3.2",
-          "downloads": 6825471,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.2.json"
-        },
-        {
-          "version": "1.4.0-alpha.1",
-          "downloads": 1563334,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-alpha.1.json"
-        },
-        {
-          "version": "1.4.0-alpha.2",
-          "downloads": 2170306,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-alpha.2.json"
-        },
-        {
-          "version": "1.4.0-beta.1",
-          "downloads": 465821,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-beta.1.json"
-        },
-        {
-          "version": "1.4.0-beta.2",
-          "downloads": 1502302,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-beta.2.json"
-        },
-        {
-          "version": "1.4.0-beta.3",
-          "downloads": 2638350,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-beta.3.json"
-        },
-        {
-          "version": "1.4.0-rc.1",
-          "downloads": 1664679,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.1.json"
-        },
-        {
-          "version": "1.4.0-rc.2",
-          "downloads": 1497193,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.2.json"
-        },
-        {
-          "version": "1.4.0-rc.3",
-          "downloads": 865264,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.3.json"
-        },
-        {
-          "version": "1.4.0-rc.4",
-          "downloads": 4360574,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.4.json"
-        },
-        {
-          "version": "1.4.0",
-          "downloads": 29667792,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0.json"
-        },
-        {
-          "version": "1.5.0-alpha.1",
-          "downloads": 2036713,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0-alpha.1.json"
-        },
-        {
-          "version": "1.5.0-alpha.2",
-          "downloads": 1267557,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0-alpha.2.json"
-        },
-        {
-          "version": "1.5.0-rc.1",
-          "downloads": 2572186,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0-rc.1.json"
-        },
-        {
-          "version": "1.5.0",
-          "downloads": 19967867,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0.json"
-        },
-        {
-          "version": "1.5.1",
-          "downloads": 30198418,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.1.json"
-        },
-        {
-          "version": "1.6.0-alpha.1",
-          "downloads": 686973,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.6.0-alpha.1.json"
-        },
-        {
-          "version": "1.6.0-rc.1",
-          "downloads": 2781534,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.6.0-rc.1.json"
-        },
-        {
-          "version": "1.6.0",
-          "downloads": 46149243,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.6.0.json"
-        },
-        {
-          "version": "1.7.0-alpha.1",
-          "downloads": 785574,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.7.0-alpha.1.json"
-        },
-        {
-          "version": "1.7.0-rc.1",
-          "downloads": 2619818,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.7.0-rc.1.json"
-        },
-        {
-          "version": "1.7.0",
-          "downloads": 44289438,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.7.0.json"
-        },
-        {
-          "version": "1.8.0-beta.1",
-          "downloads": 300932,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.0-beta.1.json"
-        },
-        {
-          "version": "1.8.0-rc.1",
-          "downloads": 1989741,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.0-rc.1.json"
-        },
-        {
-          "version": "1.8.0",
-          "downloads": 49946402,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.0.json"
-        },
-        {
-          "version": "1.8.1",
-          "downloads": 38933664,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.1.json"
-        },
-        {
-          "version": "1.9.0-alpha.1",
-          "downloads": 146577,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.9.0-alpha.1.json"
-        },
-        {
-          "version": "1.9.0-rc.1",
-          "downloads": 755006,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.9.0-rc.1.json"
-        },
-        {
-          "version": "1.9.0",
-          "downloads": 120969488,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.9.0.json"
-        },
-        {
-          "version": "1.11.2",
-          "downloads": 32390243,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.11.2.json"
-        },
-        {
-          "version": "1.12.0",
-          "downloads": 66047695,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.12.0.json"
-        },
-        {
-          "version": "1.13.0",
-          "downloads": 2720648,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.13.0.json"
-        },
-        {
-          "version": "1.13.1",
-          "downloads": 18896260,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.13.1.json"
-        },
-        {
-          "version": "1.14.0-rc.1",
-          "downloads": 121167,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.14.0-rc.1.json"
-        },
-        {
-          "version": "1.14.0",
-          "downloads": 44696632,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.14.0.json"
-        },
-        {
-          "version": "1.15.0",
-          "downloads": 36851431,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.0.json"
-        },
-        {
-          "version": "1.15.1",
-          "downloads": 5199938,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.1.json"
-        },
-        {
-          "version": "1.15.2",
-          "downloads": 2894518,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.2.json"
-        },
-        {
-          "version": "1.15.3",
-          "downloads": 125478794,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.3.json"
-        },
-        {
-          "version": "1.16.0-rc.1",
-          "downloads": 892,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.16.0-rc.1.json"
-        },
-        {
-          "version": "1.16.0",
-          "downloads": 26204934,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.16.0.json"
-        },
-        {
-          "version": "1.17.0-rc.1",
-          "downloads": 1038,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.17.0-rc.1.json"
-        },
-        {
-          "version": "1.17.0",
-          "downloads": 26028044,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.17.0.json"
-        },
-        {
-          "version": "1.18.0-rc.1",
-          "downloads": 453,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.18.0-rc.1.json"
-        },
-        {
-          "version": "1.18.0",
-          "downloads": 18049758,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.18.0.json"
-        },
-        {
-          "version": "1.19.0-rc.1",
-          "downloads": 340,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.0-rc.1.json"
-        },
-        {
-          "version": "1.19.0",
-          "downloads": 11650414,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.0.json"
-        },
-        {
-          "version": "1.19.1-rc.1",
-          "downloads": 1263,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.1-rc.1.json"
-        },
-        {
-          "version": "1.19.1",
-          "downloads": 15055659,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.1.json"
-        },
-        {
-          "version": "1.20.0-rc.1",
-          "downloads": 482,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.0-rc.1.json"
-        },
-        {
-          "version": "1.20.0",
-          "downloads": 2814932,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.0.json"
-        },
-        {
-          "version": "1.20.1-rc.1",
-          "downloads": 358,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.1-rc.1.json"
-        },
-        {
-          "version": "1.20.1",
-          "downloads": 11963391,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.1.json"
-        },
-        {
-          "version": "1.21.0-rc.1",
-          "downloads": 21775,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.21.0-rc.1.json"
-        },
-        {
-          "version": "1.21.0-rc.2",
-          "downloads": 14433,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.21.0-rc.2.json"
-        },
-        {
-          "version": "1.21.0",
-          "downloads": 5048132,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.21.0.json"
-        },
-        {
-          "version": "1.22.0-rc.1",
-          "downloads": 0,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.22.0-rc.1.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/grpc.net.common/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/grpc.net.common/index.json",
@@ -50633,6 +50120,519 @@
           "version": "2.85.0",
           "downloads": 2400764,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/grpc.net.common/2.85.0.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/index.json",
+      "id": "OpenTelemetry.Api",
+      "version": "1.22.0-rc.1",
+      "description": "OpenTelemetry .NET API",
+      "summary": "",
+      "title": "OpenTelemetry.Api",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/opentelemetry.api/1.22.0-rc.1/icon",
+      "licenseUrl": "https://www.nuget.org/packages/OpenTelemetry.Api/1.22.0-rc.1/license",
+      "projectUrl": "https://opentelemetry.io/",
+      "tags": [
+        "Observability",
+        "OpenTelemetry",
+        "Monitoring",
+        "Telemetry",
+        "Tracing",
+        "Metrics",
+        "Logging"
+      ],
+      "authors": [
+        "OpenTelemetry Authors"
+      ],
+      "owners": [
+        "OpenTelemetry"
+      ],
+      "totalDownloads": 1037376187,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "Dependency"
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.2.0-alpha.100",
+          "downloads": 253457,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.100.json"
+        },
+        {
+          "version": "0.2.0-alpha.179",
+          "downloads": 191344,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.179.json"
+        },
+        {
+          "version": "0.2.0-alpha.220",
+          "downloads": 445427,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.220.json"
+        },
+        {
+          "version": "0.2.0-alpha.275",
+          "downloads": 272106,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.2.0-alpha.275.json"
+        },
+        {
+          "version": "0.3.0-beta.1",
+          "downloads": 6359,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.3.0-beta.1.json"
+        },
+        {
+          "version": "0.4.0-beta.2",
+          "downloads": 152845,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.4.0-beta.2.json"
+        },
+        {
+          "version": "0.5.0-beta.2",
+          "downloads": 20596,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.5.0-beta.2.json"
+        },
+        {
+          "version": "0.6.0-beta.1",
+          "downloads": 325403,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.6.0-beta.1.json"
+        },
+        {
+          "version": "0.7.0-beta.1",
+          "downloads": 28328,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.7.0-beta.1.json"
+        },
+        {
+          "version": "0.8.0-beta.1",
+          "downloads": 128761,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/0.8.0-beta.1.json"
+        },
+        {
+          "version": "1.0.0-rc1.1",
+          "downloads": 674536,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc1.1.json"
+        },
+        {
+          "version": "1.0.0-rc2",
+          "downloads": 418139,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc2.json"
+        },
+        {
+          "version": "1.0.0-rc3",
+          "downloads": 34050,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc3.json"
+        },
+        {
+          "version": "1.0.0-rc4",
+          "downloads": 46020,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.0-rc4.json"
+        },
+        {
+          "version": "1.0.1",
+          "downloads": 19625596,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.0.1.json"
+        },
+        {
+          "version": "1.1.0-beta1",
+          "downloads": 2531881,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta1.json"
+        },
+        {
+          "version": "1.1.0-beta2",
+          "downloads": 552130,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta2.json"
+        },
+        {
+          "version": "1.1.0-beta3",
+          "downloads": 239365,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta3.json"
+        },
+        {
+          "version": "1.1.0-beta4",
+          "downloads": 2626141,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-beta4.json"
+        },
+        {
+          "version": "1.1.0-rc1",
+          "downloads": 364534,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0-rc1.json"
+        },
+        {
+          "version": "1.1.0",
+          "downloads": 33903114,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.1.0.json"
+        },
+        {
+          "version": "1.2.0-alpha1",
+          "downloads": 131249,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha1.json"
+        },
+        {
+          "version": "1.2.0-alpha2",
+          "downloads": 96295,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha2.json"
+        },
+        {
+          "version": "1.2.0-alpha3",
+          "downloads": 21671,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha3.json"
+        },
+        {
+          "version": "1.2.0-alpha4",
+          "downloads": 77878,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-alpha4.json"
+        },
+        {
+          "version": "1.2.0-beta1",
+          "downloads": 6205481,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-beta1.json"
+        },
+        {
+          "version": "1.2.0-beta2.1",
+          "downloads": 333789,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-beta2.1.json"
+        },
+        {
+          "version": "1.2.0-rc1",
+          "downloads": 2808955,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc1.json"
+        },
+        {
+          "version": "1.2.0-rc2",
+          "downloads": 3953145,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc2.json"
+        },
+        {
+          "version": "1.2.0-rc3",
+          "downloads": 1817286,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc3.json"
+        },
+        {
+          "version": "1.2.0-rc4",
+          "downloads": 1010340,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc4.json"
+        },
+        {
+          "version": "1.2.0-rc5",
+          "downloads": 970168,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0-rc5.json"
+        },
+        {
+          "version": "1.2.0",
+          "downloads": 8284955,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.2.0.json"
+        },
+        {
+          "version": "1.3.0-beta.1",
+          "downloads": 3147106,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0-beta.1.json"
+        },
+        {
+          "version": "1.3.0-beta.2",
+          "downloads": 280844,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0-beta.2.json"
+        },
+        {
+          "version": "1.3.0-rc.2",
+          "downloads": 1972877,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0-rc.2.json"
+        },
+        {
+          "version": "1.3.0",
+          "downloads": 16118439,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.0.json"
+        },
+        {
+          "version": "1.3.1",
+          "downloads": 17281693,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.1.json"
+        },
+        {
+          "version": "1.3.2",
+          "downloads": 6825471,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.3.2.json"
+        },
+        {
+          "version": "1.4.0-alpha.1",
+          "downloads": 1563334,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-alpha.1.json"
+        },
+        {
+          "version": "1.4.0-alpha.2",
+          "downloads": 2170306,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-alpha.2.json"
+        },
+        {
+          "version": "1.4.0-beta.1",
+          "downloads": 465821,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-beta.1.json"
+        },
+        {
+          "version": "1.4.0-beta.2",
+          "downloads": 1502302,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-beta.2.json"
+        },
+        {
+          "version": "1.4.0-beta.3",
+          "downloads": 2638350,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-beta.3.json"
+        },
+        {
+          "version": "1.4.0-rc.1",
+          "downloads": 1664679,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.1.json"
+        },
+        {
+          "version": "1.4.0-rc.2",
+          "downloads": 1497193,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.2.json"
+        },
+        {
+          "version": "1.4.0-rc.3",
+          "downloads": 865264,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.3.json"
+        },
+        {
+          "version": "1.4.0-rc.4",
+          "downloads": 4360574,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0-rc.4.json"
+        },
+        {
+          "version": "1.4.0",
+          "downloads": 29667792,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.4.0.json"
+        },
+        {
+          "version": "1.5.0-alpha.1",
+          "downloads": 2036713,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0-alpha.1.json"
+        },
+        {
+          "version": "1.5.0-alpha.2",
+          "downloads": 1267557,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0-alpha.2.json"
+        },
+        {
+          "version": "1.5.0-rc.1",
+          "downloads": 2572186,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0-rc.1.json"
+        },
+        {
+          "version": "1.5.0",
+          "downloads": 19967867,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.0.json"
+        },
+        {
+          "version": "1.5.1",
+          "downloads": 30198418,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.5.1.json"
+        },
+        {
+          "version": "1.6.0-alpha.1",
+          "downloads": 686973,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.6.0-alpha.1.json"
+        },
+        {
+          "version": "1.6.0-rc.1",
+          "downloads": 2781534,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.6.0-rc.1.json"
+        },
+        {
+          "version": "1.6.0",
+          "downloads": 46149243,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.6.0.json"
+        },
+        {
+          "version": "1.7.0-alpha.1",
+          "downloads": 785574,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.7.0-alpha.1.json"
+        },
+        {
+          "version": "1.7.0-rc.1",
+          "downloads": 2619818,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.7.0-rc.1.json"
+        },
+        {
+          "version": "1.7.0",
+          "downloads": 44289438,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.7.0.json"
+        },
+        {
+          "version": "1.8.0-beta.1",
+          "downloads": 300932,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.0-beta.1.json"
+        },
+        {
+          "version": "1.8.0-rc.1",
+          "downloads": 1989741,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.0-rc.1.json"
+        },
+        {
+          "version": "1.8.0",
+          "downloads": 49946402,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.0.json"
+        },
+        {
+          "version": "1.8.1",
+          "downloads": 38933664,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.8.1.json"
+        },
+        {
+          "version": "1.9.0-alpha.1",
+          "downloads": 146577,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.9.0-alpha.1.json"
+        },
+        {
+          "version": "1.9.0-rc.1",
+          "downloads": 755006,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.9.0-rc.1.json"
+        },
+        {
+          "version": "1.9.0",
+          "downloads": 120969488,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.9.0.json"
+        },
+        {
+          "version": "1.11.2",
+          "downloads": 32390243,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.11.2.json"
+        },
+        {
+          "version": "1.12.0",
+          "downloads": 66047695,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.12.0.json"
+        },
+        {
+          "version": "1.13.0",
+          "downloads": 2720648,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.13.0.json"
+        },
+        {
+          "version": "1.13.1",
+          "downloads": 18896260,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.13.1.json"
+        },
+        {
+          "version": "1.14.0-rc.1",
+          "downloads": 121167,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.14.0-rc.1.json"
+        },
+        {
+          "version": "1.14.0",
+          "downloads": 44696632,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.14.0.json"
+        },
+        {
+          "version": "1.15.0",
+          "downloads": 36851431,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.0.json"
+        },
+        {
+          "version": "1.15.1",
+          "downloads": 5199938,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.1.json"
+        },
+        {
+          "version": "1.15.2",
+          "downloads": 2894518,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.2.json"
+        },
+        {
+          "version": "1.15.3",
+          "downloads": 125478794,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.15.3.json"
+        },
+        {
+          "version": "1.16.0-rc.1",
+          "downloads": 892,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.16.0-rc.1.json"
+        },
+        {
+          "version": "1.16.0",
+          "downloads": 26204934,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.16.0.json"
+        },
+        {
+          "version": "1.17.0-rc.1",
+          "downloads": 1038,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.17.0-rc.1.json"
+        },
+        {
+          "version": "1.17.0",
+          "downloads": 26028044,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.17.0.json"
+        },
+        {
+          "version": "1.18.0-rc.1",
+          "downloads": 453,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.18.0-rc.1.json"
+        },
+        {
+          "version": "1.18.0",
+          "downloads": 18049758,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.18.0.json"
+        },
+        {
+          "version": "1.19.0-rc.1",
+          "downloads": 340,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.0-rc.1.json"
+        },
+        {
+          "version": "1.19.0",
+          "downloads": 11650414,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.0.json"
+        },
+        {
+          "version": "1.19.1-rc.1",
+          "downloads": 1263,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.1-rc.1.json"
+        },
+        {
+          "version": "1.19.1",
+          "downloads": 15055659,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.19.1.json"
+        },
+        {
+          "version": "1.20.0-rc.1",
+          "downloads": 482,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.0-rc.1.json"
+        },
+        {
+          "version": "1.20.0",
+          "downloads": 2814932,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.0.json"
+        },
+        {
+          "version": "1.20.1-rc.1",
+          "downloads": 358,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.1-rc.1.json"
+        },
+        {
+          "version": "1.20.1",
+          "downloads": 11963391,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.20.1.json"
+        },
+        {
+          "version": "1.21.0-rc.1",
+          "downloads": 21775,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.21.0-rc.1.json"
+        },
+        {
+          "version": "1.21.0-rc.2",
+          "downloads": 14433,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.21.0-rc.2.json"
+        },
+        {
+          "version": "1.21.0",
+          "downloads": 5048132,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.21.0.json"
+        },
+        {
+          "version": "1.22.0-rc.1",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/opentelemetry.api/1.22.0-rc.1.json"
         }
       ],
       "vulnerabilities": []
