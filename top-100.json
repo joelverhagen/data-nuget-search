@@ -3,7 +3,7 @@
     "@vocab": "http://schema.nuget.org/schema#",
     "@base": "https://api.nuget.org/v3/registration5-gz-semver2/"
   },
-  "totalHits": 574101,
+  "totalHits": 574820,
   "data": [
     {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/newtonsoft.json/index.json",
@@ -16534,12 +16534,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/awssdk.core/index.json",
       "id": "AWSSDK.Core",
-      "version": "4.1.3",
+      "version": "4.1.3.1",
       "description": "The Amazon Web Services SDK for .NET - Core Runtime",
       "summary": "",
       "title": "AWSSDK - Core Runtime",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/awssdk.core/4.1.3/icon",
-      "licenseUrl": "https://www.nuget.org/packages/AWSSDK.Core/4.1.3/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/awssdk.core/4.1.3.1/icon",
+      "licenseUrl": "https://www.nuget.org/packages/AWSSDK.Core/4.1.3.1/license",
       "projectUrl": "https://github.com/aws/aws-sdk-net/",
       "tags": [
         "AWS",
@@ -24190,6 +24190,11 @@
           "version": "4.1.3",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/awssdk.core/4.1.3.json"
+        },
+        {
+          "version": "4.1.3.1",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/awssdk.core/4.1.3.1.json"
         }
       ],
       "vulnerabilities": []
@@ -37291,529 +37296,6 @@
       "vulnerabilities": []
     },
     {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/index.json",
-      "id": "Serilog.Sinks.File",
-      "version": "8.0.0",
-      "description": "Write Serilog events to text files in plain or JSON format.",
-      "summary": "",
-      "title": "Serilog.Sinks.File",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/serilog.sinks.file/8.0.0/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Serilog.Sinks.File/8.0.0/license",
-      "projectUrl": "https://github.com/serilog/serilog/tree/main/src/Serilog.Sinks.File",
-      "tags": [
-        "serilog",
-        "file"
-      ],
-      "authors": [
-        "Serilog Contributors"
-      ],
-      "owners": [
-        "serilog"
-      ],
-      "totalDownloads": 1353699725,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "Dependency"
-        }
-      ],
-      "versions": [
-        {
-          "version": "2.0.0-beta-465",
-          "downloads": 25048,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-465.json"
-        },
-        {
-          "version": "2.0.0-beta-478",
-          "downloads": 2967,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-478.json"
-        },
-        {
-          "version": "2.0.0-beta-479",
-          "downloads": 2717,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-479.json"
-        },
-        {
-          "version": "2.0.0-beta-486",
-          "downloads": 3463,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-486.json"
-        },
-        {
-          "version": "2.0.0-beta-487",
-          "downloads": 2827,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-487.json"
-        },
-        {
-          "version": "2.0.0-beta-493",
-          "downloads": 2690,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-493.json"
-        },
-        {
-          "version": "2.0.0-beta-494",
-          "downloads": 2657,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-494.json"
-        },
-        {
-          "version": "2.0.0-beta-495",
-          "downloads": 2716,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-495.json"
-        },
-        {
-          "version": "2.0.0-beta-499",
-          "downloads": 2797,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-499.json"
-        },
-        {
-          "version": "2.0.0-beta-502",
-          "downloads": 3038,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-502.json"
-        },
-        {
-          "version": "2.0.0-beta-505",
-          "downloads": 5425,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-505.json"
-        },
-        {
-          "version": "2.0.0-beta-507",
-          "downloads": 7643,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-507.json"
-        },
-        {
-          "version": "2.0.0-beta-509",
-          "downloads": 2903,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-509.json"
-        },
-        {
-          "version": "2.0.0-beta-511",
-          "downloads": 2641,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-511.json"
-        },
-        {
-          "version": "2.0.0-beta-513",
-          "downloads": 2676,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-513.json"
-        },
-        {
-          "version": "2.0.0-beta-516",
-          "downloads": 2890,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-516.json"
-        },
-        {
-          "version": "2.0.0-beta-519",
-          "downloads": 3028,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-519.json"
-        },
-        {
-          "version": "2.0.0-beta-700",
-          "downloads": 7832,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-700.json"
-        },
-        {
-          "version": "2.0.0-rc-704",
-          "downloads": 13962,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-rc-704.json"
-        },
-        {
-          "version": "2.0.0-rc-706",
-          "downloads": 4698,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-rc-706.json"
-        },
-        {
-          "version": "2.0.0",
-          "downloads": 1157828,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0.json"
-        },
-        {
-          "version": "2.1.0-dev-00716",
-          "downloads": 2720,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0-dev-00716.json"
-        },
-        {
-          "version": "2.1.0-dev-713",
-          "downloads": 2691,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0-dev-713.json"
-        },
-        {
-          "version": "2.1.0-dev-714",
-          "downloads": 2728,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0-dev-714.json"
-        },
-        {
-          "version": "2.1.0",
-          "downloads": 305594,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0.json"
-        },
-        {
-          "version": "2.1.1-dev-00724",
-          "downloads": 3134,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.1-dev-00724.json"
-        },
-        {
-          "version": "2.2.0-dev-00725",
-          "downloads": 3021,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.2.0-dev-00725.json"
-        },
-        {
-          "version": "2.2.0",
-          "downloads": 4085911,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.2.0.json"
-        },
-        {
-          "version": "2.3.0-dev-00729",
-          "downloads": 2667,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.3.0-dev-00729.json"
-        },
-        {
-          "version": "2.3.0-dev-00733",
-          "downloads": 2782,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.3.0-dev-00733.json"
-        },
-        {
-          "version": "3.0.0-dev-00735",
-          "downloads": 3621,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.0-dev-00735.json"
-        },
-        {
-          "version": "3.0.0-dev-00736",
-          "downloads": 2697,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.0-dev-00736.json"
-        },
-        {
-          "version": "3.0.0",
-          "downloads": 421309,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.0.json"
-        },
-        {
-          "version": "3.0.1-dev-00739",
-          "downloads": 2762,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.1-dev-00739.json"
-        },
-        {
-          "version": "3.0.1-dev-00741",
-          "downloads": 2717,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.1-dev-00741.json"
-        },
-        {
-          "version": "3.0.1",
-          "downloads": 1189068,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.1.json"
-        },
-        {
-          "version": "3.1.0-dev-00747",
-          "downloads": 3506,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.0-dev-00747.json"
-        },
-        {
-          "version": "3.1.0-dev-00750",
-          "downloads": 2654,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.0-dev-00750.json"
-        },
-        {
-          "version": "3.1.0",
-          "downloads": 1706638,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.0.json"
-        },
-        {
-          "version": "3.1.1-dev-00754",
-          "downloads": 2706,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.1-dev-00754.json"
-        },
-        {
-          "version": "3.1.1",
-          "downloads": 462041,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.1.json"
-        },
-        {
-          "version": "3.1.2-dev-00761",
-          "downloads": 3644,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.2-dev-00761.json"
-        },
-        {
-          "version": "3.2.0-dev-00762",
-          "downloads": 6783,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0-dev-00762.json"
-        },
-        {
-          "version": "3.2.0-dev-00764",
-          "downloads": 2773,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0-dev-00764.json"
-        },
-        {
-          "version": "3.2.0-dev-00766",
-          "downloads": 3500,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0-dev-00766.json"
-        },
-        {
-          "version": "3.2.0",
-          "downloads": 82306483,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0.json"
-        },
-        {
-          "version": "4.0.0-dev-00788",
-          "downloads": 4459,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.0-dev-00788.json"
-        },
-        {
-          "version": "4.0.0",
-          "downloads": 169598485,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.0.json"
-        },
-        {
-          "version": "4.0.1-dev-00790",
-          "downloads": 32396,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00790.json"
-        },
-        {
-          "version": "4.0.1-dev-00792",
-          "downloads": 5110,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00792.json"
-        },
-        {
-          "version": "4.0.1-dev-00795",
-          "downloads": 29612,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00795.json"
-        },
-        {
-          "version": "4.0.1-dev-00796",
-          "downloads": 207260,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00796.json"
-        },
-        {
-          "version": "4.0.1-dev-00798",
-          "downloads": 90399,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00798.json"
-        },
-        {
-          "version": "4.0.1-dev-00801",
-          "downloads": 125096,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00801.json"
-        },
-        {
-          "version": "4.1.0-dev-00806",
-          "downloads": 21499,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00806.json"
-        },
-        {
-          "version": "4.1.0-dev-00817",
-          "downloads": 38391,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00817.json"
-        },
-        {
-          "version": "4.1.0-dev-00833",
-          "downloads": 10334,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00833.json"
-        },
-        {
-          "version": "4.1.0-dev-00838",
-          "downloads": 116018,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00838.json"
-        },
-        {
-          "version": "4.1.0-dev-00847",
-          "downloads": 83805,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00847.json"
-        },
-        {
-          "version": "4.1.0-dev-00850",
-          "downloads": 146550,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00850.json"
-        },
-        {
-          "version": "4.1.0-dev-00860",
-          "downloads": 2149,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00860.json"
-        },
-        {
-          "version": "4.1.0",
-          "downloads": 202789405,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0.json"
-        },
-        {
-          "version": "5.0.0-dev-00862",
-          "downloads": 27884,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00862.json"
-        },
-        {
-          "version": "5.0.0-dev-00864",
-          "downloads": 134965,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00864.json"
-        },
-        {
-          "version": "5.0.0-dev-00870",
-          "downloads": 32556,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00870.json"
-        },
-        {
-          "version": "5.0.0-dev-00873",
-          "downloads": 11842,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00873.json"
-        },
-        {
-          "version": "5.0.0-dev-00876",
-          "downloads": 22497,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00876.json"
-        },
-        {
-          "version": "5.0.0-dev-00880",
-          "downloads": 126153,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00880.json"
-        },
-        {
-          "version": "5.0.0-dev-00887",
-          "downloads": 436980,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00887.json"
-        },
-        {
-          "version": "5.0.0-dev-00901",
-          "downloads": 13169,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00901.json"
-        },
-        {
-          "version": "5.0.0-dev-00905",
-          "downloads": 299265,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00905.json"
-        },
-        {
-          "version": "5.0.0-dev-00909",
-          "downloads": 7348666,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00909.json"
-        },
-        {
-          "version": "5.0.0-dev-00920",
-          "downloads": 7264,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00920.json"
-        },
-        {
-          "version": "5.0.0-dev-00927",
-          "downloads": 1834,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00927.json"
-        },
-        {
-          "version": "5.0.0-dev-00930",
-          "downloads": 1802,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00930.json"
-        },
-        {
-          "version": "5.0.0-dev-00933",
-          "downloads": 2987,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00933.json"
-        },
-        {
-          "version": "5.0.0-dev-00935",
-          "downloads": 1638,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00935.json"
-        },
-        {
-          "version": "5.0.0-dev-00938",
-          "downloads": 1707,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00938.json"
-        },
-        {
-          "version": "5.0.0-dev-00940",
-          "downloads": 8639,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00940.json"
-        },
-        {
-          "version": "5.0.0-dev-00942",
-          "downloads": 5823,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00942.json"
-        },
-        {
-          "version": "5.0.0",
-          "downloads": 533358602,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0.json"
-        },
-        {
-          "version": "5.0.1-dev-00947",
-          "downloads": 1650586,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00947.json"
-        },
-        {
-          "version": "5.0.1-dev-00966",
-          "downloads": 1680,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00966.json"
-        },
-        {
-          "version": "5.0.1-dev-00967",
-          "downloads": 1682,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00967.json"
-        },
-        {
-          "version": "5.0.1-dev-00968",
-          "downloads": 818287,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00968.json"
-        },
-        {
-          "version": "5.0.1-dev-00972",
-          "downloads": 495303,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00972.json"
-        },
-        {
-          "version": "5.0.1-dev-00976",
-          "downloads": 21743,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00976.json"
-        },
-        {
-          "version": "6.0.0-dev-00979",
-          "downloads": 4675,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/6.0.0-dev-00979.json"
-        },
-        {
-          "version": "6.0.0",
-          "downloads": 182362790,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/6.0.0.json"
-        },
-        {
-          "version": "7.0.0-dev-02301",
-          "downloads": 116008,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/7.0.0-dev-02301.json"
-        },
-        {
-          "version": "7.0.0",
-          "downloads": 160816014,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/7.0.0.json"
-        },
-        {
-          "version": "7.0.1-dev-02315",
-          "downloads": 69417,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/7.0.1-dev-02315.json"
-        },
-        {
-          "version": "8.0.0-dev-02318",
-          "downloads": 220773,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02318.json"
-        },
-        {
-          "version": "8.0.0-dev-02323",
-          "downloads": 625,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02323.json"
-        },
-        {
-          "version": "8.0.0-dev-02331",
-          "downloads": 2086,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02331.json"
-        },
-        {
-          "version": "8.0.0-dev-02334",
-          "downloads": 861,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02334.json"
-        },
-        {
-          "version": "8.0.0-nblumhardt-02322",
-          "downloads": 170860,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-nblumhardt-02322.json"
-        },
-        {
-          "version": "8.0.0",
-          "downloads": 0,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/azure.storage.blobs/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/azure.storage.blobs/index.json",
@@ -38339,6 +37821,529 @@
           "version": "12.31.0-beta.2",
           "downloads": 2469,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/azure.storage.blobs/12.31.0-beta.2.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/index.json",
+      "id": "Serilog.Sinks.File",
+      "version": "8.0.0",
+      "description": "Write Serilog events to text files in plain or JSON format.",
+      "summary": "",
+      "title": "Serilog.Sinks.File",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/serilog.sinks.file/8.0.0/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Serilog.Sinks.File/8.0.0/license",
+      "projectUrl": "https://github.com/serilog/serilog/tree/main/src/Serilog.Sinks.File",
+      "tags": [
+        "serilog",
+        "file"
+      ],
+      "authors": [
+        "Serilog Contributors"
+      ],
+      "owners": [
+        "serilog"
+      ],
+      "totalDownloads": 1353699725,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "Dependency"
+        }
+      ],
+      "versions": [
+        {
+          "version": "2.0.0-beta-465",
+          "downloads": 25048,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-465.json"
+        },
+        {
+          "version": "2.0.0-beta-478",
+          "downloads": 2967,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-478.json"
+        },
+        {
+          "version": "2.0.0-beta-479",
+          "downloads": 2717,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-479.json"
+        },
+        {
+          "version": "2.0.0-beta-486",
+          "downloads": 3463,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-486.json"
+        },
+        {
+          "version": "2.0.0-beta-487",
+          "downloads": 2827,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-487.json"
+        },
+        {
+          "version": "2.0.0-beta-493",
+          "downloads": 2690,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-493.json"
+        },
+        {
+          "version": "2.0.0-beta-494",
+          "downloads": 2657,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-494.json"
+        },
+        {
+          "version": "2.0.0-beta-495",
+          "downloads": 2716,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-495.json"
+        },
+        {
+          "version": "2.0.0-beta-499",
+          "downloads": 2797,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-499.json"
+        },
+        {
+          "version": "2.0.0-beta-502",
+          "downloads": 3038,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-502.json"
+        },
+        {
+          "version": "2.0.0-beta-505",
+          "downloads": 5425,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-505.json"
+        },
+        {
+          "version": "2.0.0-beta-507",
+          "downloads": 7643,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-507.json"
+        },
+        {
+          "version": "2.0.0-beta-509",
+          "downloads": 2903,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-509.json"
+        },
+        {
+          "version": "2.0.0-beta-511",
+          "downloads": 2641,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-511.json"
+        },
+        {
+          "version": "2.0.0-beta-513",
+          "downloads": 2676,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-513.json"
+        },
+        {
+          "version": "2.0.0-beta-516",
+          "downloads": 2890,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-516.json"
+        },
+        {
+          "version": "2.0.0-beta-519",
+          "downloads": 3028,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-519.json"
+        },
+        {
+          "version": "2.0.0-beta-700",
+          "downloads": 7832,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-beta-700.json"
+        },
+        {
+          "version": "2.0.0-rc-704",
+          "downloads": 13962,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-rc-704.json"
+        },
+        {
+          "version": "2.0.0-rc-706",
+          "downloads": 4698,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0-rc-706.json"
+        },
+        {
+          "version": "2.0.0",
+          "downloads": 1157828,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.0.0.json"
+        },
+        {
+          "version": "2.1.0-dev-00716",
+          "downloads": 2720,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0-dev-00716.json"
+        },
+        {
+          "version": "2.1.0-dev-713",
+          "downloads": 2691,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0-dev-713.json"
+        },
+        {
+          "version": "2.1.0-dev-714",
+          "downloads": 2728,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0-dev-714.json"
+        },
+        {
+          "version": "2.1.0",
+          "downloads": 305594,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.0.json"
+        },
+        {
+          "version": "2.1.1-dev-00724",
+          "downloads": 3134,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.1.1-dev-00724.json"
+        },
+        {
+          "version": "2.2.0-dev-00725",
+          "downloads": 3021,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.2.0-dev-00725.json"
+        },
+        {
+          "version": "2.2.0",
+          "downloads": 4085911,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.2.0.json"
+        },
+        {
+          "version": "2.3.0-dev-00729",
+          "downloads": 2667,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.3.0-dev-00729.json"
+        },
+        {
+          "version": "2.3.0-dev-00733",
+          "downloads": 2782,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/2.3.0-dev-00733.json"
+        },
+        {
+          "version": "3.0.0-dev-00735",
+          "downloads": 3621,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.0-dev-00735.json"
+        },
+        {
+          "version": "3.0.0-dev-00736",
+          "downloads": 2697,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.0-dev-00736.json"
+        },
+        {
+          "version": "3.0.0",
+          "downloads": 421309,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.0.json"
+        },
+        {
+          "version": "3.0.1-dev-00739",
+          "downloads": 2762,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.1-dev-00739.json"
+        },
+        {
+          "version": "3.0.1-dev-00741",
+          "downloads": 2717,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.1-dev-00741.json"
+        },
+        {
+          "version": "3.0.1",
+          "downloads": 1189068,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.0.1.json"
+        },
+        {
+          "version": "3.1.0-dev-00747",
+          "downloads": 3506,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.0-dev-00747.json"
+        },
+        {
+          "version": "3.1.0-dev-00750",
+          "downloads": 2654,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.0-dev-00750.json"
+        },
+        {
+          "version": "3.1.0",
+          "downloads": 1706638,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.0.json"
+        },
+        {
+          "version": "3.1.1-dev-00754",
+          "downloads": 2706,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.1-dev-00754.json"
+        },
+        {
+          "version": "3.1.1",
+          "downloads": 462041,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.1.json"
+        },
+        {
+          "version": "3.1.2-dev-00761",
+          "downloads": 3644,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.1.2-dev-00761.json"
+        },
+        {
+          "version": "3.2.0-dev-00762",
+          "downloads": 6783,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0-dev-00762.json"
+        },
+        {
+          "version": "3.2.0-dev-00764",
+          "downloads": 2773,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0-dev-00764.json"
+        },
+        {
+          "version": "3.2.0-dev-00766",
+          "downloads": 3500,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0-dev-00766.json"
+        },
+        {
+          "version": "3.2.0",
+          "downloads": 82306483,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/3.2.0.json"
+        },
+        {
+          "version": "4.0.0-dev-00788",
+          "downloads": 4459,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.0-dev-00788.json"
+        },
+        {
+          "version": "4.0.0",
+          "downloads": 169598485,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.0.json"
+        },
+        {
+          "version": "4.0.1-dev-00790",
+          "downloads": 32396,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00790.json"
+        },
+        {
+          "version": "4.0.1-dev-00792",
+          "downloads": 5110,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00792.json"
+        },
+        {
+          "version": "4.0.1-dev-00795",
+          "downloads": 29612,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00795.json"
+        },
+        {
+          "version": "4.0.1-dev-00796",
+          "downloads": 207260,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00796.json"
+        },
+        {
+          "version": "4.0.1-dev-00798",
+          "downloads": 90399,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00798.json"
+        },
+        {
+          "version": "4.0.1-dev-00801",
+          "downloads": 125096,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.0.1-dev-00801.json"
+        },
+        {
+          "version": "4.1.0-dev-00806",
+          "downloads": 21499,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00806.json"
+        },
+        {
+          "version": "4.1.0-dev-00817",
+          "downloads": 38391,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00817.json"
+        },
+        {
+          "version": "4.1.0-dev-00833",
+          "downloads": 10334,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00833.json"
+        },
+        {
+          "version": "4.1.0-dev-00838",
+          "downloads": 116018,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00838.json"
+        },
+        {
+          "version": "4.1.0-dev-00847",
+          "downloads": 83805,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00847.json"
+        },
+        {
+          "version": "4.1.0-dev-00850",
+          "downloads": 146550,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00850.json"
+        },
+        {
+          "version": "4.1.0-dev-00860",
+          "downloads": 2149,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0-dev-00860.json"
+        },
+        {
+          "version": "4.1.0",
+          "downloads": 202789405,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/4.1.0.json"
+        },
+        {
+          "version": "5.0.0-dev-00862",
+          "downloads": 27884,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00862.json"
+        },
+        {
+          "version": "5.0.0-dev-00864",
+          "downloads": 134965,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00864.json"
+        },
+        {
+          "version": "5.0.0-dev-00870",
+          "downloads": 32556,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00870.json"
+        },
+        {
+          "version": "5.0.0-dev-00873",
+          "downloads": 11842,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00873.json"
+        },
+        {
+          "version": "5.0.0-dev-00876",
+          "downloads": 22497,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00876.json"
+        },
+        {
+          "version": "5.0.0-dev-00880",
+          "downloads": 126153,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00880.json"
+        },
+        {
+          "version": "5.0.0-dev-00887",
+          "downloads": 436980,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00887.json"
+        },
+        {
+          "version": "5.0.0-dev-00901",
+          "downloads": 13169,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00901.json"
+        },
+        {
+          "version": "5.0.0-dev-00905",
+          "downloads": 299265,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00905.json"
+        },
+        {
+          "version": "5.0.0-dev-00909",
+          "downloads": 7348666,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00909.json"
+        },
+        {
+          "version": "5.0.0-dev-00920",
+          "downloads": 7264,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00920.json"
+        },
+        {
+          "version": "5.0.0-dev-00927",
+          "downloads": 1834,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00927.json"
+        },
+        {
+          "version": "5.0.0-dev-00930",
+          "downloads": 1802,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00930.json"
+        },
+        {
+          "version": "5.0.0-dev-00933",
+          "downloads": 2987,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00933.json"
+        },
+        {
+          "version": "5.0.0-dev-00935",
+          "downloads": 1638,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00935.json"
+        },
+        {
+          "version": "5.0.0-dev-00938",
+          "downloads": 1707,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00938.json"
+        },
+        {
+          "version": "5.0.0-dev-00940",
+          "downloads": 8639,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00940.json"
+        },
+        {
+          "version": "5.0.0-dev-00942",
+          "downloads": 5823,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0-dev-00942.json"
+        },
+        {
+          "version": "5.0.0",
+          "downloads": 533358602,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.0.json"
+        },
+        {
+          "version": "5.0.1-dev-00947",
+          "downloads": 1650586,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00947.json"
+        },
+        {
+          "version": "5.0.1-dev-00966",
+          "downloads": 1680,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00966.json"
+        },
+        {
+          "version": "5.0.1-dev-00967",
+          "downloads": 1682,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00967.json"
+        },
+        {
+          "version": "5.0.1-dev-00968",
+          "downloads": 818287,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00968.json"
+        },
+        {
+          "version": "5.0.1-dev-00972",
+          "downloads": 495303,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00972.json"
+        },
+        {
+          "version": "5.0.1-dev-00976",
+          "downloads": 21743,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/5.0.1-dev-00976.json"
+        },
+        {
+          "version": "6.0.0-dev-00979",
+          "downloads": 4675,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/6.0.0-dev-00979.json"
+        },
+        {
+          "version": "6.0.0",
+          "downloads": 182362790,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/6.0.0.json"
+        },
+        {
+          "version": "7.0.0-dev-02301",
+          "downloads": 116008,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/7.0.0-dev-02301.json"
+        },
+        {
+          "version": "7.0.0",
+          "downloads": 160816014,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/7.0.0.json"
+        },
+        {
+          "version": "7.0.1-dev-02315",
+          "downloads": 69417,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/7.0.1-dev-02315.json"
+        },
+        {
+          "version": "8.0.0-dev-02318",
+          "downloads": 220773,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02318.json"
+        },
+        {
+          "version": "8.0.0-dev-02323",
+          "downloads": 625,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02323.json"
+        },
+        {
+          "version": "8.0.0-dev-02331",
+          "downloads": 2086,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02331.json"
+        },
+        {
+          "version": "8.0.0-dev-02334",
+          "downloads": 861,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-dev-02334.json"
+        },
+        {
+          "version": "8.0.0-nblumhardt-02322",
+          "downloads": 170860,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0-nblumhardt-02322.json"
+        },
+        {
+          "version": "8.0.0",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/serilog.sinks.file/8.0.0.json"
         }
       ],
       "vulnerabilities": []
@@ -58145,232 +58150,6 @@
       "vulnerabilities": []
     },
     {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/index.json",
-      "id": "Polly.Core",
-      "version": "8.9.1",
-      "description": "Polly.Core is a .NET resilience and transient-fault-handling library that allows developers to express resilience strategies such as Retry, Circuit Breaker, Hedging, Timeout, Chaos and Fallback in a fluent and thread-safe manner.",
-      "summary": "",
-      "title": "Polly.Core",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/polly.core/8.9.1/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Polly.Core/8.9.1/license",
-      "projectUrl": "https://github.com/App-vNext/Polly",
-      "tags": [
-        "Polly",
-        "Simmy",
-        "Exception",
-        "Handling",
-        "Resilience",
-        "Transient",
-        "Fault",
-        "Policy",
-        "Circuit",
-        "Breaker",
-        "CircuitBreaker",
-        "Chaos",
-        "ChaosEngineering",
-        "Retry",
-        "Wait",
-        "Fallback",
-        "Timeout",
-        "Parallelization",
-        "Hedging"
-      ],
-      "authors": [
-        "Michael Wolfenden, App vNext"
-      ],
-      "owners": [
-        "joelhulen",
-        "Polly"
-      ],
-      "totalDownloads": 822008791,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "Dependency"
-        }
-      ],
-      "versions": [
-        {
-          "version": "8.0.0-alpha.1",
-          "downloads": 21032,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.1.json"
-        },
-        {
-          "version": "8.0.0-alpha.2",
-          "downloads": 10059,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.2.json"
-        },
-        {
-          "version": "8.0.0-alpha.3",
-          "downloads": 1609,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.3.json"
-        },
-        {
-          "version": "8.0.0-alpha.4",
-          "downloads": 5171,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.4.json"
-        },
-        {
-          "version": "8.0.0-alpha.5",
-          "downloads": 51132,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.5.json"
-        },
-        {
-          "version": "8.0.0-alpha.6",
-          "downloads": 67262,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.6.json"
-        },
-        {
-          "version": "8.0.0-alpha.7",
-          "downloads": 17993,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.7.json"
-        },
-        {
-          "version": "8.0.0-alpha.8",
-          "downloads": 54594,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.8.json"
-        },
-        {
-          "version": "8.0.0-alpha.9",
-          "downloads": 5432,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.9.json"
-        },
-        {
-          "version": "8.0.0-beta.1",
-          "downloads": 13765,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-beta.1.json"
-        },
-        {
-          "version": "8.0.0-beta.2",
-          "downloads": 723540,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-beta.2.json"
-        },
-        {
-          "version": "8.0.0",
-          "downloads": 22639502,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0.json"
-        },
-        {
-          "version": "8.1.0",
-          "downloads": 21132932,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.1.0.json"
-        },
-        {
-          "version": "8.2.0",
-          "downloads": 30274249,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.2.0.json"
-        },
-        {
-          "version": "8.2.1",
-          "downloads": 13484676,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.2.1.json"
-        },
-        {
-          "version": "8.3.0",
-          "downloads": 36797910,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.3.0.json"
-        },
-        {
-          "version": "8.3.1",
-          "downloads": 35815580,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.3.1.json"
-        },
-        {
-          "version": "8.4.0",
-          "downloads": 27088036,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.4.0.json"
-        },
-        {
-          "version": "8.4.1",
-          "downloads": 51049141,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.4.1.json"
-        },
-        {
-          "version": "8.4.2",
-          "downloads": 193471993,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.4.2.json"
-        },
-        {
-          "version": "8.5.0",
-          "downloads": 43751443,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.5.0.json"
-        },
-        {
-          "version": "8.5.1",
-          "downloads": 14559270,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.5.1.json"
-        },
-        {
-          "version": "8.5.2",
-          "downloads": 73109733,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.5.2.json"
-        },
-        {
-          "version": "8.6.0",
-          "downloads": 3518538,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.0.json"
-        },
-        {
-          "version": "8.6.1",
-          "downloads": 10891914,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.1.json"
-        },
-        {
-          "version": "8.6.2",
-          "downloads": 17974526,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.2.json"
-        },
-        {
-          "version": "8.6.3",
-          "downloads": 22317325,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.3.json"
-        },
-        {
-          "version": "8.6.4",
-          "downloads": 32825477,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.4.json"
-        },
-        {
-          "version": "8.6.5",
-          "downloads": 60328032,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.5.json"
-        },
-        {
-          "version": "8.6.6",
-          "downloads": 54530412,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.6.json"
-        },
-        {
-          "version": "8.7.0",
-          "downloads": 37641876,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.7.0.json"
-        },
-        {
-          "version": "8.8.0",
-          "downloads": 11508906,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.8.0.json"
-        },
-        {
-          "version": "8.8.1",
-          "downloads": 575899,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.8.1.json"
-        },
-        {
-          "version": "8.9.0",
-          "downloads": 2158939,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.9.0.json"
-        },
-        {
-          "version": "8.9.1",
-          "downloads": 3590893,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.9.1.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/fluentassertions/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/fluentassertions/index.json",
@@ -58964,6 +58743,232 @@
           "version": "8.11.0",
           "downloads": 3688219,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/fluentassertions/8.11.0.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/index.json",
+      "id": "Polly.Core",
+      "version": "8.9.1",
+      "description": "Polly.Core is a .NET resilience and transient-fault-handling library that allows developers to express resilience strategies such as Retry, Circuit Breaker, Hedging, Timeout, Chaos and Fallback in a fluent and thread-safe manner.",
+      "summary": "",
+      "title": "Polly.Core",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/polly.core/8.9.1/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Polly.Core/8.9.1/license",
+      "projectUrl": "https://github.com/App-vNext/Polly",
+      "tags": [
+        "Polly",
+        "Simmy",
+        "Exception",
+        "Handling",
+        "Resilience",
+        "Transient",
+        "Fault",
+        "Policy",
+        "Circuit",
+        "Breaker",
+        "CircuitBreaker",
+        "Chaos",
+        "ChaosEngineering",
+        "Retry",
+        "Wait",
+        "Fallback",
+        "Timeout",
+        "Parallelization",
+        "Hedging"
+      ],
+      "authors": [
+        "Michael Wolfenden, App vNext"
+      ],
+      "owners": [
+        "joelhulen",
+        "Polly"
+      ],
+      "totalDownloads": 822008791,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "Dependency"
+        }
+      ],
+      "versions": [
+        {
+          "version": "8.0.0-alpha.1",
+          "downloads": 21032,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.1.json"
+        },
+        {
+          "version": "8.0.0-alpha.2",
+          "downloads": 10059,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.2.json"
+        },
+        {
+          "version": "8.0.0-alpha.3",
+          "downloads": 1609,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.3.json"
+        },
+        {
+          "version": "8.0.0-alpha.4",
+          "downloads": 5171,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.4.json"
+        },
+        {
+          "version": "8.0.0-alpha.5",
+          "downloads": 51132,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.5.json"
+        },
+        {
+          "version": "8.0.0-alpha.6",
+          "downloads": 67262,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.6.json"
+        },
+        {
+          "version": "8.0.0-alpha.7",
+          "downloads": 17993,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.7.json"
+        },
+        {
+          "version": "8.0.0-alpha.8",
+          "downloads": 54594,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.8.json"
+        },
+        {
+          "version": "8.0.0-alpha.9",
+          "downloads": 5432,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-alpha.9.json"
+        },
+        {
+          "version": "8.0.0-beta.1",
+          "downloads": 13765,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-beta.1.json"
+        },
+        {
+          "version": "8.0.0-beta.2",
+          "downloads": 723540,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0-beta.2.json"
+        },
+        {
+          "version": "8.0.0",
+          "downloads": 22639502,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.0.0.json"
+        },
+        {
+          "version": "8.1.0",
+          "downloads": 21132932,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.1.0.json"
+        },
+        {
+          "version": "8.2.0",
+          "downloads": 30274249,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.2.0.json"
+        },
+        {
+          "version": "8.2.1",
+          "downloads": 13484676,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.2.1.json"
+        },
+        {
+          "version": "8.3.0",
+          "downloads": 36797910,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.3.0.json"
+        },
+        {
+          "version": "8.3.1",
+          "downloads": 35815580,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.3.1.json"
+        },
+        {
+          "version": "8.4.0",
+          "downloads": 27088036,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.4.0.json"
+        },
+        {
+          "version": "8.4.1",
+          "downloads": 51049141,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.4.1.json"
+        },
+        {
+          "version": "8.4.2",
+          "downloads": 193471993,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.4.2.json"
+        },
+        {
+          "version": "8.5.0",
+          "downloads": 43751443,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.5.0.json"
+        },
+        {
+          "version": "8.5.1",
+          "downloads": 14559270,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.5.1.json"
+        },
+        {
+          "version": "8.5.2",
+          "downloads": 73109733,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.5.2.json"
+        },
+        {
+          "version": "8.6.0",
+          "downloads": 3518538,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.0.json"
+        },
+        {
+          "version": "8.6.1",
+          "downloads": 10891914,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.1.json"
+        },
+        {
+          "version": "8.6.2",
+          "downloads": 17974526,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.2.json"
+        },
+        {
+          "version": "8.6.3",
+          "downloads": 22317325,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.3.json"
+        },
+        {
+          "version": "8.6.4",
+          "downloads": 32825477,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.4.json"
+        },
+        {
+          "version": "8.6.5",
+          "downloads": 60328032,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.5.json"
+        },
+        {
+          "version": "8.6.6",
+          "downloads": 54530412,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.6.6.json"
+        },
+        {
+          "version": "8.7.0",
+          "downloads": 37641876,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.7.0.json"
+        },
+        {
+          "version": "8.8.0",
+          "downloads": 11508906,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.8.0.json"
+        },
+        {
+          "version": "8.8.1",
+          "downloads": 575899,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.8.1.json"
+        },
+        {
+          "version": "8.9.0",
+          "downloads": 2158939,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.9.0.json"
+        },
+        {
+          "version": "8.9.1",
+          "downloads": 3590893,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/polly.core/8.9.1.json"
         }
       ],
       "vulnerabilities": []
@@ -61004,12 +61009,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/awssdk.s3/index.json",
       "id": "AWSSDK.S3",
-      "version": "4.1.4.2",
+      "version": "4.1.4.3",
       "description": "The Amazon Web Services SDK for .NET - Amazon Simple Storage Service",
       "summary": "",
       "title": "AWSSDK - S3",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/awssdk.s3/4.1.4.2/icon",
-      "licenseUrl": "https://www.nuget.org/packages/AWSSDK.S3/4.1.4.2/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/awssdk.s3/4.1.4.3/icon",
+      "licenseUrl": "https://www.nuget.org/packages/AWSSDK.S3/4.1.4.3/license",
       "projectUrl": "https://github.com/aws/aws-sdk-net/",
       "tags": [
         "AWS",
@@ -68926,6 +68931,11 @@
           "version": "4.1.4.2",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/awssdk.s3/4.1.4.2.json"
+        },
+        {
+          "version": "4.1.4.3",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/awssdk.s3/4.1.4.3.json"
         }
       ],
       "vulnerabilities": []

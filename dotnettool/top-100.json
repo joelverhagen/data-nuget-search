@@ -3,7 +3,7 @@
     "@vocab": "http://schema.nuget.org/schema#",
     "@base": "https://api.nuget.org/v3/registration5-gz-semver2/"
   },
-  "totalHits": 11721,
+  "totalHits": 11739,
   "data": [
     {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/cake.tool/index.json",
@@ -27511,100 +27511,6 @@
       "vulnerabilities": []
     },
     {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/index.json",
-      "id": "dotnet-format",
-      "version": "5.1.250801",
-      "description": "Command line tool for formatting C# and Visual Basic code files based on .editorconfig settings.",
-      "summary": "",
-      "title": "dotnet-format",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/dotnet-format/5.1.250801/icon",
-      "licenseUrl": "https://www.nuget.org/packages/dotnet-format/5.1.250801/license",
-      "projectUrl": "https://github.com/dotnet/format",
-      "tags": [],
-      "authors": [
-        "Microsoft"
-      ],
-      "owners": [
-        "dotnetframework",
-        "Microsoft",
-        "RoslynTeam"
-      ],
-      "totalDownloads": 13051715,
-      "verified": false,
-      "packageTypes": [
-        {
-          "name": "DotnetTool"
-        }
-      ],
-      "versions": [
-        {
-          "version": "3.0.0-beta4-19105-10",
-          "downloads": 1616,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.0.0-beta4-19105-10.json"
-        },
-        {
-          "version": "3.0.2",
-          "downloads": 5642,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.0.2.json"
-        },
-        {
-          "version": "3.0.4",
-          "downloads": 10453,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.0.4.json"
-        },
-        {
-          "version": "3.1.37601",
-          "downloads": 178162,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.1.37601.json"
-        },
-        {
-          "version": "3.2.107702",
-          "downloads": 26233,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.2.107702.json"
-        },
-        {
-          "version": "3.3.111304",
-          "downloads": 210273,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.3.111304.json"
-        },
-        {
-          "version": "4.0.130203",
-          "downloads": 360113,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/4.0.130203.json"
-        },
-        {
-          "version": "4.1.131201",
-          "downloads": 661838,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/4.1.131201.json"
-        },
-        {
-          "version": "5.0.211103",
-          "downloads": 690795,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/5.0.211103.json"
-        },
-        {
-          "version": "5.1.225507",
-          "downloads": 1124575,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/5.1.225507.json"
-        },
-        {
-          "version": "5.1.250801",
-          "downloads": 9777188,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/5.1.250801.json"
-        }
-      ],
-      "deprecation": {
-        "message": "This package has been deprecated as it is now included in the .NET SDK. See https://github.com/dotnet/format/issues/1268 for more details.",
-        "reasons": [
-          "Other",
-          "Legacy"
-        ]
-      },
-      "vulnerabilities": []
-    },
-    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/cyclonedx/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/cyclonedx/index.json",
@@ -28036,6 +27942,100 @@
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/cyclonedx/6.3.2.json"
         }
       ],
+      "vulnerabilities": []
+    },
+    {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/index.json",
+      "id": "dotnet-format",
+      "version": "5.1.250801",
+      "description": "Command line tool for formatting C# and Visual Basic code files based on .editorconfig settings.",
+      "summary": "",
+      "title": "dotnet-format",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/dotnet-format/5.1.250801/icon",
+      "licenseUrl": "https://www.nuget.org/packages/dotnet-format/5.1.250801/license",
+      "projectUrl": "https://github.com/dotnet/format",
+      "tags": [],
+      "authors": [
+        "Microsoft"
+      ],
+      "owners": [
+        "dotnetframework",
+        "Microsoft",
+        "RoslynTeam"
+      ],
+      "totalDownloads": 13051715,
+      "verified": false,
+      "packageTypes": [
+        {
+          "name": "DotnetTool"
+        }
+      ],
+      "versions": [
+        {
+          "version": "3.0.0-beta4-19105-10",
+          "downloads": 1616,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.0.0-beta4-19105-10.json"
+        },
+        {
+          "version": "3.0.2",
+          "downloads": 5642,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.0.2.json"
+        },
+        {
+          "version": "3.0.4",
+          "downloads": 10453,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.0.4.json"
+        },
+        {
+          "version": "3.1.37601",
+          "downloads": 178162,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.1.37601.json"
+        },
+        {
+          "version": "3.2.107702",
+          "downloads": 26233,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.2.107702.json"
+        },
+        {
+          "version": "3.3.111304",
+          "downloads": 210273,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/3.3.111304.json"
+        },
+        {
+          "version": "4.0.130203",
+          "downloads": 360113,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/4.0.130203.json"
+        },
+        {
+          "version": "4.1.131201",
+          "downloads": 661838,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/4.1.131201.json"
+        },
+        {
+          "version": "5.0.211103",
+          "downloads": 690795,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/5.0.211103.json"
+        },
+        {
+          "version": "5.1.225507",
+          "downloads": 1124575,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/5.1.225507.json"
+        },
+        {
+          "version": "5.1.250801",
+          "downloads": 9777188,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-format/5.1.250801.json"
+        }
+      ],
+      "deprecation": {
+        "message": "This package has been deprecated as it is now included in the .NET SDK. See https://github.com/dotnet/format/issues/1268 for more details.",
+        "reasons": [
+          "Other",
+          "Legacy"
+        ]
+      },
       "vulnerabilities": []
     },
     {
@@ -39394,6 +39394,189 @@
       "vulnerabilities": []
     },
     {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/index.json",
+      "id": "dotnet-affected",
+      "version": "7.0.1",
+      "description": "A .NET CLI tool that works out which MSBuild projects a set of changes affects, so large repositories and monorepos can build and test a fraction of themselves instead of all of it. Compares the working tree against a baseline commit, maps changed files to the projects that own them, and walks the project graph for everything depending on those.",
+      "summary": "",
+      "title": "dotnet-affected",
+      "licenseUrl": "https://www.nuget.org/packages/dotnet-affected/7.0.1/license",
+      "projectUrl": "https://dotnet-affected.com/",
+      "tags": [
+        "msbuild",
+        "monorepo",
+        "affected",
+        "incremental-build",
+        "ci",
+        "continuous-integration",
+        "git",
+        "dotnet-tool"
+      ],
+      "authors": [
+        "Leonardo Chaia"
+      ],
+      "owners": [
+        "lchaia"
+      ],
+      "totalDownloads": 5221924,
+      "verified": false,
+      "packageTypes": [
+        {
+          "name": "DotnetTool"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0-preview-1",
+          "downloads": 566,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-1.json"
+        },
+        {
+          "version": "1.0.0-preview-2",
+          "downloads": 470,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-2.json"
+        },
+        {
+          "version": "1.0.0-preview-3",
+          "downloads": 596,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-3.json"
+        },
+        {
+          "version": "1.0.0-preview-4",
+          "downloads": 666,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-4.json"
+        },
+        {
+          "version": "1.0.0-preview-5",
+          "downloads": 609,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-5.json"
+        },
+        {
+          "version": "2.0.0-preview-1",
+          "downloads": 27000,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.0.0-preview-1.json"
+        },
+        {
+          "version": "2.1.0",
+          "downloads": 5320,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.1.0.json"
+        },
+        {
+          "version": "2.2.0-preview",
+          "downloads": 502,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.2.0-preview.json"
+        },
+        {
+          "version": "2.2.0",
+          "downloads": 535499,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.2.0.json"
+        },
+        {
+          "version": "3.0.0-preview-1",
+          "downloads": 584,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-1.json"
+        },
+        {
+          "version": "3.0.0-preview-2",
+          "downloads": 624,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-2.json"
+        },
+        {
+          "version": "3.0.0-preview-3",
+          "downloads": 652,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-3.json"
+        },
+        {
+          "version": "3.0.0-preview-4",
+          "downloads": 753,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-4.json"
+        },
+        {
+          "version": "3.0.0",
+          "downloads": 123954,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0.json"
+        },
+        {
+          "version": "3.1.0",
+          "downloads": 1606,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.1.0.json"
+        },
+        {
+          "version": "3.1.1",
+          "downloads": 77757,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.1.1.json"
+        },
+        {
+          "version": "3.2.0",
+          "downloads": 135605,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.2.0.json"
+        },
+        {
+          "version": "4.0.0",
+          "downloads": 2159605,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/4.0.0.json"
+        },
+        {
+          "version": "4.0.1",
+          "downloads": 21161,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/4.0.1.json"
+        },
+        {
+          "version": "5.0.0",
+          "downloads": 381306,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/5.0.0.json"
+        },
+        {
+          "version": "6.0.0-preview-1",
+          "downloads": 112246,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.0.0-preview-1.json"
+        },
+        {
+          "version": "6.0.0",
+          "downloads": 73095,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.0.0.json"
+        },
+        {
+          "version": "6.1.0-preview-1",
+          "downloads": 1700,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.1.0-preview-1.json"
+        },
+        {
+          "version": "6.1.0",
+          "downloads": 382481,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.1.0.json"
+        },
+        {
+          "version": "6.2.0-preview-1",
+          "downloads": 26747,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.2.0-preview-1.json"
+        },
+        {
+          "version": "6.2.0",
+          "downloads": 814183,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.2.0.json"
+        },
+        {
+          "version": "7.0.0-preview.1",
+          "downloads": 20481,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/7.0.0-preview.1.json"
+        },
+        {
+          "version": "7.0.0",
+          "downloads": 9905,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/7.0.0.json"
+        },
+        {
+          "version": "7.0.1",
+          "downloads": 305765,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/7.0.1.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/minver-cli/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/minver-cli/index.json",
@@ -39789,189 +39972,6 @@
           "version": "8.1.0-alpha.1",
           "downloads": 189,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/minver-cli/8.1.0-alpha.1.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/index.json",
-      "id": "dotnet-affected",
-      "version": "7.0.1",
-      "description": "A .NET CLI tool that works out which MSBuild projects a set of changes affects, so large repositories and monorepos can build and test a fraction of themselves instead of all of it. Compares the working tree against a baseline commit, maps changed files to the projects that own them, and walks the project graph for everything depending on those.",
-      "summary": "",
-      "title": "dotnet-affected",
-      "licenseUrl": "https://www.nuget.org/packages/dotnet-affected/7.0.1/license",
-      "projectUrl": "https://dotnet-affected.com/",
-      "tags": [
-        "msbuild",
-        "monorepo",
-        "affected",
-        "incremental-build",
-        "ci",
-        "continuous-integration",
-        "git",
-        "dotnet-tool"
-      ],
-      "authors": [
-        "Leonardo Chaia"
-      ],
-      "owners": [
-        "lchaia"
-      ],
-      "totalDownloads": 5221924,
-      "verified": false,
-      "packageTypes": [
-        {
-          "name": "DotnetTool"
-        }
-      ],
-      "versions": [
-        {
-          "version": "1.0.0-preview-1",
-          "downloads": 566,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-1.json"
-        },
-        {
-          "version": "1.0.0-preview-2",
-          "downloads": 470,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-2.json"
-        },
-        {
-          "version": "1.0.0-preview-3",
-          "downloads": 596,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-3.json"
-        },
-        {
-          "version": "1.0.0-preview-4",
-          "downloads": 666,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-4.json"
-        },
-        {
-          "version": "1.0.0-preview-5",
-          "downloads": 609,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/1.0.0-preview-5.json"
-        },
-        {
-          "version": "2.0.0-preview-1",
-          "downloads": 27000,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.0.0-preview-1.json"
-        },
-        {
-          "version": "2.1.0",
-          "downloads": 5320,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.1.0.json"
-        },
-        {
-          "version": "2.2.0-preview",
-          "downloads": 502,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.2.0-preview.json"
-        },
-        {
-          "version": "2.2.0",
-          "downloads": 535499,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/2.2.0.json"
-        },
-        {
-          "version": "3.0.0-preview-1",
-          "downloads": 584,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-1.json"
-        },
-        {
-          "version": "3.0.0-preview-2",
-          "downloads": 624,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-2.json"
-        },
-        {
-          "version": "3.0.0-preview-3",
-          "downloads": 652,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-3.json"
-        },
-        {
-          "version": "3.0.0-preview-4",
-          "downloads": 753,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0-preview-4.json"
-        },
-        {
-          "version": "3.0.0",
-          "downloads": 123954,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.0.0.json"
-        },
-        {
-          "version": "3.1.0",
-          "downloads": 1606,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.1.0.json"
-        },
-        {
-          "version": "3.1.1",
-          "downloads": 77757,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.1.1.json"
-        },
-        {
-          "version": "3.2.0",
-          "downloads": 135605,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/3.2.0.json"
-        },
-        {
-          "version": "4.0.0",
-          "downloads": 2159605,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/4.0.0.json"
-        },
-        {
-          "version": "4.0.1",
-          "downloads": 21161,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/4.0.1.json"
-        },
-        {
-          "version": "5.0.0",
-          "downloads": 381306,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/5.0.0.json"
-        },
-        {
-          "version": "6.0.0-preview-1",
-          "downloads": 112246,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.0.0-preview-1.json"
-        },
-        {
-          "version": "6.0.0",
-          "downloads": 73095,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.0.0.json"
-        },
-        {
-          "version": "6.1.0-preview-1",
-          "downloads": 1700,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.1.0-preview-1.json"
-        },
-        {
-          "version": "6.1.0",
-          "downloads": 382481,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.1.0.json"
-        },
-        {
-          "version": "6.2.0-preview-1",
-          "downloads": 26747,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.2.0-preview-1.json"
-        },
-        {
-          "version": "6.2.0",
-          "downloads": 814183,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/6.2.0.json"
-        },
-        {
-          "version": "7.0.0-preview.1",
-          "downloads": 20481,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/7.0.0-preview.1.json"
-        },
-        {
-          "version": "7.0.0",
-          "downloads": 9905,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/7.0.0.json"
-        },
-        {
-          "version": "7.0.1",
-          "downloads": 305765,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-affected/7.0.1.json"
         }
       ],
       "vulnerabilities": []
@@ -40499,6 +40499,285 @@
           "version": "10.0.750501",
           "downloads": 408263,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-stack/10.0.750501.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/index.json",
+      "id": "Aspire.Cli",
+      "version": "17.0.1",
+      "description": "Command line tool for Aspire developers.",
+      "summary": "",
+      "title": "Aspire.Cli",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/aspire.cli/17.0.1/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Aspire.Cli/17.0.1/license",
+      "projectUrl": "https://github.com/microsoft/aspire",
+      "tags": [
+        "aspire",
+        "cli"
+      ],
+      "authors": [
+        "Microsoft"
+      ],
+      "owners": [
+        "aspire",
+        "Microsoft"
+      ],
+      "totalDownloads": 3319611,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "DotnetTool"
+        }
+      ],
+      "versions": [
+        {
+          "version": "9.2.0-preview.1.25209.2",
+          "downloads": 18984,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.2.0-preview.1.25209.2.json"
+        },
+        {
+          "version": "9.2.1-preview.1.25222.1",
+          "downloads": 2606,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.2.1-preview.1.25222.1.json"
+        },
+        {
+          "version": "9.3.0-preview.1.25265.20",
+          "downloads": 6938,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.3.0-preview.1.25265.20.json"
+        },
+        {
+          "version": "9.3.1-preview.1.25305.6",
+          "downloads": 15569,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.3.1-preview.1.25305.6.json"
+        },
+        {
+          "version": "9.4.0-preview.1.25378.8",
+          "downloads": 971,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.0-preview.1.25378.8.json"
+        },
+        {
+          "version": "9.4.0",
+          "downloads": 9940,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.0.json"
+        },
+        {
+          "version": "9.4.1",
+          "downloads": 4709,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.1.json"
+        },
+        {
+          "version": "9.4.2",
+          "downloads": 13570,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.2.json"
+        },
+        {
+          "version": "9.5.0",
+          "downloads": 6529,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.5.0.json"
+        },
+        {
+          "version": "9.5.1",
+          "downloads": 7915,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.5.1.json"
+        },
+        {
+          "version": "9.5.2",
+          "downloads": 30352,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.5.2.json"
+        },
+        {
+          "version": "13.0.0",
+          "downloads": 28333,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.0.0.json"
+        },
+        {
+          "version": "13.0.1",
+          "downloads": 10602,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.0.1.json"
+        },
+        {
+          "version": "13.0.2",
+          "downloads": 8081,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.0.2.json"
+        },
+        {
+          "version": "13.1.0",
+          "downloads": 57699,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.0.json"
+        },
+        {
+          "version": "13.1.1",
+          "downloads": 93341,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.1.json"
+        },
+        {
+          "version": "13.1.2",
+          "downloads": 19758,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.2.json"
+        },
+        {
+          "version": "13.1.3",
+          "downloads": 4420,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.3.json"
+        },
+        {
+          "version": "13.2.0",
+          "downloads": 15863,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.0.json"
+        },
+        {
+          "version": "13.2.1",
+          "downloads": 14350,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.1.json"
+        },
+        {
+          "version": "13.2.2",
+          "downloads": 22660,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.2.json"
+        },
+        {
+          "version": "13.2.3",
+          "downloads": 6231,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.3.json"
+        },
+        {
+          "version": "13.2.4",
+          "downloads": 51120,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.4.json"
+        },
+        {
+          "version": "13.3.0",
+          "downloads": 6715,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.0.json"
+        },
+        {
+          "version": "13.3.1",
+          "downloads": 16564,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.1.json"
+        },
+        {
+          "version": "13.3.2",
+          "downloads": 2777,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.2.json"
+        },
+        {
+          "version": "13.3.3",
+          "downloads": 8758,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.3.json"
+        },
+        {
+          "version": "13.3.4",
+          "downloads": 9561,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.4.json"
+        },
+        {
+          "version": "13.3.5",
+          "downloads": 30534,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.5.json"
+        },
+        {
+          "version": "13.4.0",
+          "downloads": 12259,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.0.json"
+        },
+        {
+          "version": "13.4.1",
+          "downloads": 952,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.1.json"
+        },
+        {
+          "version": "13.4.2",
+          "downloads": 19626,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.2.json"
+        },
+        {
+          "version": "13.4.3",
+          "downloads": 35530,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.3.json"
+        },
+        {
+          "version": "13.4.4",
+          "downloads": 10852,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.4.json"
+        },
+        {
+          "version": "13.4.5",
+          "downloads": 17893,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.5.json"
+        },
+        {
+          "version": "13.4.6",
+          "downloads": 229130,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.6.json"
+        },
+        {
+          "version": "13.5.0",
+          "downloads": 89201,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.0.json"
+        },
+        {
+          "version": "13.5.1",
+          "downloads": 27899,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.1.json"
+        },
+        {
+          "version": "13.5.2",
+          "downloads": 51726,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.2.json"
+        },
+        {
+          "version": "13.5.3",
+          "downloads": 326054,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.3.json"
+        },
+        {
+          "version": "13.5.4",
+          "downloads": 199462,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.4.json"
+        },
+        {
+          "version": "13.6.0",
+          "downloads": 168841,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.0.json"
+        },
+        {
+          "version": "13.6.1",
+          "downloads": 337065,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.1.json"
+        },
+        {
+          "version": "13.6.2",
+          "downloads": 35093,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.2.json"
+        },
+        {
+          "version": "13.6.3",
+          "downloads": 35151,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.3.json"
+        },
+        {
+          "version": "13.6.4",
+          "downloads": 291686,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.4.json"
+        },
+        {
+          "version": "13.6.5",
+          "downloads": 565825,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.5.json"
+        },
+        {
+          "version": "17.0.0",
+          "downloads": 339916,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/17.0.0.json"
+        },
+        {
+          "version": "17.0.1",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/17.0.1.json"
         }
       ],
       "vulnerabilities": []
@@ -42395,285 +42674,6 @@
       "vulnerabilities": []
     },
     {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/index.json",
-      "id": "Aspire.Cli",
-      "version": "17.0.1",
-      "description": "Command line tool for Aspire developers.",
-      "summary": "",
-      "title": "Aspire.Cli",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/aspire.cli/17.0.1/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Aspire.Cli/17.0.1/license",
-      "projectUrl": "https://github.com/microsoft/aspire",
-      "tags": [
-        "aspire",
-        "cli"
-      ],
-      "authors": [
-        "Microsoft"
-      ],
-      "owners": [
-        "aspire",
-        "Microsoft"
-      ],
-      "totalDownloads": 3319611,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "DotnetTool"
-        }
-      ],
-      "versions": [
-        {
-          "version": "9.2.0-preview.1.25209.2",
-          "downloads": 18984,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.2.0-preview.1.25209.2.json"
-        },
-        {
-          "version": "9.2.1-preview.1.25222.1",
-          "downloads": 2606,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.2.1-preview.1.25222.1.json"
-        },
-        {
-          "version": "9.3.0-preview.1.25265.20",
-          "downloads": 6938,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.3.0-preview.1.25265.20.json"
-        },
-        {
-          "version": "9.3.1-preview.1.25305.6",
-          "downloads": 15569,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.3.1-preview.1.25305.6.json"
-        },
-        {
-          "version": "9.4.0-preview.1.25378.8",
-          "downloads": 971,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.0-preview.1.25378.8.json"
-        },
-        {
-          "version": "9.4.0",
-          "downloads": 9940,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.0.json"
-        },
-        {
-          "version": "9.4.1",
-          "downloads": 4709,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.1.json"
-        },
-        {
-          "version": "9.4.2",
-          "downloads": 13570,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.4.2.json"
-        },
-        {
-          "version": "9.5.0",
-          "downloads": 6529,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.5.0.json"
-        },
-        {
-          "version": "9.5.1",
-          "downloads": 7915,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.5.1.json"
-        },
-        {
-          "version": "9.5.2",
-          "downloads": 30352,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/9.5.2.json"
-        },
-        {
-          "version": "13.0.0",
-          "downloads": 28333,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.0.0.json"
-        },
-        {
-          "version": "13.0.1",
-          "downloads": 10602,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.0.1.json"
-        },
-        {
-          "version": "13.0.2",
-          "downloads": 8081,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.0.2.json"
-        },
-        {
-          "version": "13.1.0",
-          "downloads": 57699,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.0.json"
-        },
-        {
-          "version": "13.1.1",
-          "downloads": 93341,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.1.json"
-        },
-        {
-          "version": "13.1.2",
-          "downloads": 19758,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.2.json"
-        },
-        {
-          "version": "13.1.3",
-          "downloads": 4420,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.1.3.json"
-        },
-        {
-          "version": "13.2.0",
-          "downloads": 15863,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.0.json"
-        },
-        {
-          "version": "13.2.1",
-          "downloads": 14350,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.1.json"
-        },
-        {
-          "version": "13.2.2",
-          "downloads": 22660,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.2.json"
-        },
-        {
-          "version": "13.2.3",
-          "downloads": 6231,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.3.json"
-        },
-        {
-          "version": "13.2.4",
-          "downloads": 51120,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.2.4.json"
-        },
-        {
-          "version": "13.3.0",
-          "downloads": 6715,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.0.json"
-        },
-        {
-          "version": "13.3.1",
-          "downloads": 16564,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.1.json"
-        },
-        {
-          "version": "13.3.2",
-          "downloads": 2777,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.2.json"
-        },
-        {
-          "version": "13.3.3",
-          "downloads": 8758,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.3.json"
-        },
-        {
-          "version": "13.3.4",
-          "downloads": 9561,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.4.json"
-        },
-        {
-          "version": "13.3.5",
-          "downloads": 30534,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.3.5.json"
-        },
-        {
-          "version": "13.4.0",
-          "downloads": 12259,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.0.json"
-        },
-        {
-          "version": "13.4.1",
-          "downloads": 952,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.1.json"
-        },
-        {
-          "version": "13.4.2",
-          "downloads": 19626,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.2.json"
-        },
-        {
-          "version": "13.4.3",
-          "downloads": 35530,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.3.json"
-        },
-        {
-          "version": "13.4.4",
-          "downloads": 10852,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.4.json"
-        },
-        {
-          "version": "13.4.5",
-          "downloads": 17893,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.5.json"
-        },
-        {
-          "version": "13.4.6",
-          "downloads": 229130,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.4.6.json"
-        },
-        {
-          "version": "13.5.0",
-          "downloads": 89201,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.0.json"
-        },
-        {
-          "version": "13.5.1",
-          "downloads": 27899,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.1.json"
-        },
-        {
-          "version": "13.5.2",
-          "downloads": 51726,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.2.json"
-        },
-        {
-          "version": "13.5.3",
-          "downloads": 326054,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.3.json"
-        },
-        {
-          "version": "13.5.4",
-          "downloads": 199462,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.5.4.json"
-        },
-        {
-          "version": "13.6.0",
-          "downloads": 168841,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.0.json"
-        },
-        {
-          "version": "13.6.1",
-          "downloads": 337065,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.1.json"
-        },
-        {
-          "version": "13.6.2",
-          "downloads": 35093,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.2.json"
-        },
-        {
-          "version": "13.6.3",
-          "downloads": 35151,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.3.json"
-        },
-        {
-          "version": "13.6.4",
-          "downloads": 291686,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.4.json"
-        },
-        {
-          "version": "13.6.5",
-          "downloads": 565825,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/13.6.5.json"
-        },
-        {
-          "version": "17.0.0",
-          "downloads": 339916,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/17.0.0.json"
-        },
-        {
-          "version": "17.0.1",
-          "downloads": 0,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aspire.cli/17.0.1.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/ilspycmd/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/ilspycmd/index.json",
@@ -43336,6 +43336,104 @@
       "vulnerabilities": []
     },
     {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/index.json",
+      "id": "dotnetsay",
+      "version": "3.0.3",
+      "description": "A simple .NET tool that prints dotnetbot",
+      "summary": "",
+      "title": "dotnetsay",
+      "licenseUrl": "https://www.nuget.org/packages/dotnetsay/3.0.3/license",
+      "tags": [],
+      "authors": [
+        "Richard Lander"
+      ],
+      "owners": [
+        "richlander"
+      ],
+      "totalDownloads": 3455428,
+      "verified": false,
+      "packageTypes": [
+        {
+          "name": "DotnetTool"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloads": 2051,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/1.0.0.json"
+        },
+        {
+          "version": "2.0.0",
+          "downloads": 2379,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.0.0.json"
+        },
+        {
+          "version": "2.1.0",
+          "downloads": 1826,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.0.json"
+        },
+        {
+          "version": "2.1.1",
+          "downloads": 1677,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.1.json"
+        },
+        {
+          "version": "2.1.2",
+          "downloads": 1745,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.2.json"
+        },
+        {
+          "version": "2.1.3",
+          "downloads": 2975,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.3.json"
+        },
+        {
+          "version": "2.1.4",
+          "downloads": 47496,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.4.json"
+        },
+        {
+          "version": "2.1.5",
+          "downloads": 781,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.5.json"
+        },
+        {
+          "version": "2.1.6",
+          "downloads": 817,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.6.json"
+        },
+        {
+          "version": "2.1.7",
+          "downloads": 198311,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.7.json"
+        },
+        {
+          "version": "3.0.0",
+          "downloads": 195,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.0.json"
+        },
+        {
+          "version": "3.0.1",
+          "downloads": 234,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.1.json"
+        },
+        {
+          "version": "3.0.2",
+          "downloads": 413,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.2.json"
+        },
+        {
+          "version": "3.0.3",
+          "downloads": 3194528,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.3.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-symbol/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-symbol/index.json",
@@ -43539,104 +43637,6 @@
           "version": "10.0.750501",
           "downloads": 63047,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnet-symbol/10.0.750501.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/index.json",
-      "id": "dotnetsay",
-      "version": "3.0.3",
-      "description": "A simple .NET tool that prints dotnetbot",
-      "summary": "",
-      "title": "dotnetsay",
-      "licenseUrl": "https://www.nuget.org/packages/dotnetsay/3.0.3/license",
-      "tags": [],
-      "authors": [
-        "Richard Lander"
-      ],
-      "owners": [
-        "richlander"
-      ],
-      "totalDownloads": 3455428,
-      "verified": false,
-      "packageTypes": [
-        {
-          "name": "DotnetTool"
-        }
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "downloads": 2051,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/1.0.0.json"
-        },
-        {
-          "version": "2.0.0",
-          "downloads": 2379,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.0.0.json"
-        },
-        {
-          "version": "2.1.0",
-          "downloads": 1826,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.0.json"
-        },
-        {
-          "version": "2.1.1",
-          "downloads": 1677,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.1.json"
-        },
-        {
-          "version": "2.1.2",
-          "downloads": 1745,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.2.json"
-        },
-        {
-          "version": "2.1.3",
-          "downloads": 2975,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.3.json"
-        },
-        {
-          "version": "2.1.4",
-          "downloads": 47496,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.4.json"
-        },
-        {
-          "version": "2.1.5",
-          "downloads": 781,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.5.json"
-        },
-        {
-          "version": "2.1.6",
-          "downloads": 817,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.6.json"
-        },
-        {
-          "version": "2.1.7",
-          "downloads": 198311,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/2.1.7.json"
-        },
-        {
-          "version": "3.0.0",
-          "downloads": 195,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.0.json"
-        },
-        {
-          "version": "3.0.1",
-          "downloads": 234,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.1.json"
-        },
-        {
-          "version": "3.0.2",
-          "downloads": 413,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.2.json"
-        },
-        {
-          "version": "3.0.3",
-          "downloads": 3194528,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/dotnetsay/3.0.3.json"
         }
       ],
       "vulnerabilities": []
@@ -44589,11 +44589,11 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/index.json",
       "id": "FunFair.BuildVersion",
-      "version": "6.2.20.2611-main",
+      "version": "6.2.21.2628-pull-439-merge",
       "description": "Build versioning tool.",
       "summary": "",
       "title": "FunFair.BuildVersion",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/funfair.buildversion/6.2.20.2611-main/icon",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/funfair.buildversion/6.2.21.2628-pull-439-merge/icon",
       "projectUrl": "https://github.com/funfair-tech/funfair-build-version",
       "tags": [
         "FunFair",
@@ -58613,6 +58613,86 @@
           "version": "6.2.20.2611-main",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.20.2611-main.json"
+        },
+        {
+          "version": "6.2.20.2612-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.20.2612-main.json"
+        },
+        {
+          "version": "6.2.20.2613-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.20.2613-main.json"
+        },
+        {
+          "version": "6.2.20.2614-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.20.2614-main.json"
+        },
+        {
+          "version": "6.2.21.2616-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2616-main.json"
+        },
+        {
+          "version": "6.2.21.2617-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2617-main.json"
+        },
+        {
+          "version": "6.2.21.2618-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2618-main.json"
+        },
+        {
+          "version": "6.2.21.2619-build-number-al",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2619-build-number-al.json"
+        },
+        {
+          "version": "6.2.21.2620-build-number-al",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2620-build-number-al.json"
+        },
+        {
+          "version": "6.2.21.2621-build-number-al",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2621-build-number-al.json"
+        },
+        {
+          "version": "6.2.21.2622-pull-438-merge",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2622-pull-438-merge.json"
+        },
+        {
+          "version": "6.2.21.2623-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2623-main.json"
+        },
+        {
+          "version": "6.2.21.2624-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2624-main.json"
+        },
+        {
+          "version": "6.2.21.2625-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2625-main.json"
+        },
+        {
+          "version": "6.2.21.2626-native-aot-tool",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2626-native-aot-tool.json"
+        },
+        {
+          "version": "6.2.21.2627-native-aot-tool",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2627-native-aot-tool.json"
+        },
+        {
+          "version": "6.2.21.2628-pull-439-merge",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/funfair.buildversion/6.2.21.2628-pull-439-merge.json"
         }
       ],
       "vulnerabilities": []
@@ -63305,12 +63385,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/strawberryshake.tools/index.json",
       "id": "StrawberryShake.Tools",
-      "version": "16.8.1",
+      "version": "16.8.2",
       "description": "Package Description",
       "summary": "",
       "title": "StrawberryShake.Tools",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/strawberryshake.tools/16.8.1/icon",
-      "licenseUrl": "https://www.nuget.org/packages/StrawberryShake.Tools/16.8.1/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/strawberryshake.tools/16.8.2/icon",
+      "licenseUrl": "https://www.nuget.org/packages/StrawberryShake.Tools/16.8.2/license",
       "projectUrl": "https://chillicream.com/",
       "tags": [
         "GraphQL",
@@ -64374,6 +64454,11 @@
           "version": "16.8.1",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/strawberryshake.tools/16.8.1.json"
+        },
+        {
+          "version": "16.8.2",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/strawberryshake.tools/16.8.2.json"
         }
       ],
       "vulnerabilities": []
@@ -73138,11 +73223,11 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/nuget-license/index.json",
       "id": "nuget-license",
-      "version": "4.0.19",
+      "version": "4.0.20",
       "description": "A .net tool to print and validate the licenses of .net code. This tool supports .NET (Core), .NET Standard and .NET Framework projects.",
       "summary": "",
       "title": ".NET Tool to print and validate the licenses of dotnet project(s)",
-      "licenseUrl": "https://www.nuget.org/packages/nuget-license/4.0.19/license",
+      "licenseUrl": "https://www.nuget.org/packages/nuget-license/4.0.20/license",
       "projectUrl": "https://github.com/sensslen/nuget-license",
       "tags": [
         "NuGet",
@@ -73456,6 +73541,11 @@
           "version": "4.0.19",
           "downloads": 86313,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/nuget-license/4.0.19.json"
+        },
+        {
+          "version": "4.0.20",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/nuget-license/4.0.20.json"
         }
       ],
       "vulnerabilities": []
@@ -73465,12 +73555,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.powerapps.cli.tool/index.json",
       "id": "Microsoft.PowerApps.CLI.Tool",
-      "version": "2.16.1",
+      "version": "2.17.1",
       "description": "Microsoft PowerPlatform CLI is a simple, single-stop, developer command-line interface (CLI) for developing customizations and extensions for Microsoft PowerPlatform. See project site how to install",
       "summary": "",
       "title": "Microsoft PowerPlatform CLI",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.powerapps.cli.tool/2.16.1/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Microsoft.PowerApps.CLI.Tool/2.16.1/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.powerapps.cli.tool/2.17.1/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Microsoft.PowerApps.CLI.Tool/2.17.1/license",
       "projectUrl": "https://learn.microsoft.com/en-us/power-platform/developer/cli/introduction",
       "tags": [
         "Dynamics",
@@ -73860,6 +73950,11 @@
           "version": "2.16.1",
           "downloads": 140985,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.powerapps.cli.tool/2.16.1.json"
+        },
+        {
+          "version": "2.17.1",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.powerapps.cli.tool/2.17.1.json"
         }
       ],
       "vulnerabilities": []
@@ -78104,11 +78199,11 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/index.json",
       "id": "Credfeto.ChangeLog.Cmd",
-      "version": "1.10.222.3165-main",
+      "version": "1.10.223.3174-main",
       "description": "Changelog manager dotnet tool.",
       "summary": "",
       "title": "Credfeto.ChangeLog.Cmd",
-      "licenseUrl": "https://www.nuget.org/packages/Credfeto.ChangeLog.Cmd/1.10.222.3165-main/license",
+      "licenseUrl": "https://www.nuget.org/packages/Credfeto.ChangeLog.Cmd/1.10.223.3174-main/license",
       "projectUrl": "https://github.com/credfeto/credfeto-changelog-manager",
       "tags": [
         "Changelog",
@@ -95644,6 +95739,51 @@
           "version": "1.10.222.3165-main",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.222.3165-main.json"
+        },
+        {
+          "version": "1.10.222.3166-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.222.3166-main.json"
+        },
+        {
+          "version": "1.10.222.3167-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.222.3167-main.json"
+        },
+        {
+          "version": "1.10.222.3168-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.222.3168-main.json"
+        },
+        {
+          "version": "1.10.222.3169",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.222.3169.json"
+        },
+        {
+          "version": "1.10.223.3170-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.223.3170-main.json"
+        },
+        {
+          "version": "1.10.223.3171-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.223.3171-main.json"
+        },
+        {
+          "version": "1.10.223.3172-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.223.3172-main.json"
+        },
+        {
+          "version": "1.10.223.3173-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.223.3173-main.json"
+        },
+        {
+          "version": "1.10.223.3174-main",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/credfeto.changelog.cmd/1.10.223.3174-main.json"
         }
       ],
       "vulnerabilities": []
@@ -98773,11 +98913,11 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/browserstack-sdk/index.json",
       "id": "browserstack-sdk",
-      "version": "1.61.1",
+      "version": "1.61.2",
       "description": "Package Description",
       "summary": "",
       "title": "browserstack-sdk",
-      "licenseUrl": "https://www.nuget.org/packages/browserstack-sdk/1.61.1/license",
+      "licenseUrl": "https://www.nuget.org/packages/browserstack-sdk/1.61.2/license",
       "tags": [],
       "authors": [
         "browserstack-sdk"
@@ -99992,6 +100132,11 @@
           "version": "1.61.1",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/browserstack-sdk/1.61.1.json"
+        },
+        {
+          "version": "1.61.2",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/browserstack-sdk/1.61.2.json"
         }
       ],
       "vulnerabilities": []
@@ -103580,6 +103725,105 @@
       "vulnerabilities": []
     },
     {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/index.json",
+      "id": "Amazon.Lambda.TestTool-8.0",
+      "version": "0.19.0",
+      "description": "A tool to help debug and test your .NET 8.0 AWS Lambda functions locally.",
+      "summary": "",
+      "title": "Amazon.Lambda.TestTool-8.0",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/amazon.lambda.testtool-8.0/0.19.0/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Amazon.Lambda.TestTool-8.0/0.19.0/license",
+      "projectUrl": "https://github.com/aws/aws-lambda-dotnet",
+      "tags": [
+        "AWS",
+        "Amazon",
+        "Lambda"
+      ],
+      "authors": [
+        "Amazon Web Services"
+      ],
+      "owners": [
+        "awsdotnet"
+      ],
+      "totalDownloads": 1832633,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "DotnetTool"
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.15.0",
+          "downloads": 8087,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.0.json"
+        },
+        {
+          "version": "0.15.1",
+          "downloads": 132408,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.1.json"
+        },
+        {
+          "version": "0.15.2",
+          "downloads": 579358,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.2.json"
+        },
+        {
+          "version": "0.15.3",
+          "downloads": 34611,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.3.json"
+        },
+        {
+          "version": "0.16.0",
+          "downloads": 210370,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.0.json"
+        },
+        {
+          "version": "0.16.1",
+          "downloads": 48612,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.1.json"
+        },
+        {
+          "version": "0.16.2",
+          "downloads": 410120,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.2.json"
+        },
+        {
+          "version": "0.16.3",
+          "downloads": 219187,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.3.json"
+        },
+        {
+          "version": "0.17.0",
+          "downloads": 85389,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.17.0.json"
+        },
+        {
+          "version": "0.17.1",
+          "downloads": 18599,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.17.1.json"
+        },
+        {
+          "version": "0.17.2",
+          "downloads": 18447,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.17.2.json"
+        },
+        {
+          "version": "0.18.0",
+          "downloads": 67445,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.18.0.json"
+        },
+        {
+          "version": "0.19.0",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.19.0.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/octopus.octoversion.tool/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/octopus.octoversion.tool/index.json",
@@ -104244,105 +104488,6 @@
           "version": "2.0.24",
           "downloads": 851,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/octopus.octoversion.tool/2.0.24.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/index.json",
-      "id": "Amazon.Lambda.TestTool-8.0",
-      "version": "0.19.0",
-      "description": "A tool to help debug and test your .NET 8.0 AWS Lambda functions locally.",
-      "summary": "",
-      "title": "Amazon.Lambda.TestTool-8.0",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/amazon.lambda.testtool-8.0/0.19.0/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Amazon.Lambda.TestTool-8.0/0.19.0/license",
-      "projectUrl": "https://github.com/aws/aws-lambda-dotnet",
-      "tags": [
-        "AWS",
-        "Amazon",
-        "Lambda"
-      ],
-      "authors": [
-        "Amazon Web Services"
-      ],
-      "owners": [
-        "awsdotnet"
-      ],
-      "totalDownloads": 1832633,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "DotnetTool"
-        }
-      ],
-      "versions": [
-        {
-          "version": "0.15.0",
-          "downloads": 8087,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.0.json"
-        },
-        {
-          "version": "0.15.1",
-          "downloads": 132408,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.1.json"
-        },
-        {
-          "version": "0.15.2",
-          "downloads": 579358,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.2.json"
-        },
-        {
-          "version": "0.15.3",
-          "downloads": 34611,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.15.3.json"
-        },
-        {
-          "version": "0.16.0",
-          "downloads": 210370,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.0.json"
-        },
-        {
-          "version": "0.16.1",
-          "downloads": 48612,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.1.json"
-        },
-        {
-          "version": "0.16.2",
-          "downloads": 410120,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.2.json"
-        },
-        {
-          "version": "0.16.3",
-          "downloads": 219187,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.16.3.json"
-        },
-        {
-          "version": "0.17.0",
-          "downloads": 85389,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.17.0.json"
-        },
-        {
-          "version": "0.17.1",
-          "downloads": 18599,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.17.1.json"
-        },
-        {
-          "version": "0.17.2",
-          "downloads": 18447,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.17.2.json"
-        },
-        {
-          "version": "0.18.0",
-          "downloads": 67445,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.18.0.json"
-        },
-        {
-          "version": "0.19.0",
-          "downloads": 0,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/amazon.lambda.testtool-8.0/0.19.0.json"
         }
       ],
       "vulnerabilities": []
