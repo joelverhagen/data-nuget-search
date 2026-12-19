@@ -3,7 +3,7 @@
     "@vocab": "http://schema.nuget.org/schema#",
     "@base": "https://api.nuget.org/v3/registration5-gz-semver2/"
   },
-  "totalHits": 4170,
+  "totalHits": 4173,
   "data": [
     {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.azure.functions.worker.projecttemplates/index.json",
@@ -94120,12 +94120,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/uno.templates/index.json",
       "id": "Uno.Templates",
-      "version": "7.1.0-dev.76",
+      "version": "7.1.0-dev.78",
       "description": "Templates for creating Uno Platform apps and libraries",
       "summary": "",
       "title": "Uno.Templates",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/uno.templates/7.1.0-dev.76/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Uno.Templates/7.1.0-dev.76/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/uno.templates/7.1.0-dev.78/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Uno.Templates/7.1.0-dev.78/license",
       "projectUrl": "https://github.com/unoplatform/uno.templates",
       "tags": [
         "dotnet-new",
@@ -101391,6 +101391,11 @@
           "version": "7.1.0-dev.76",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/uno.templates/7.1.0-dev.76.json"
+        },
+        {
+          "version": "7.1.0-dev.78",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/uno.templates/7.1.0-dev.78.json"
         }
       ],
       "vulnerabilities": []
@@ -138310,6 +138315,109 @@
       "vulnerabilities": []
     },
     {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/index.json",
+      "id": "Microsoft.Maui.Templates.net11",
+      "version": "11.0.20",
+      "description": ".NET Multi-platform App UI (.NET MAUI) project and item templates.",
+      "summary": "",
+      "title": ".NET MAUI Templates",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.maui.templates.net11/11.0.20/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Microsoft.Maui.Templates.net11/11.0.20/license",
+      "projectUrl": "https://github.com/dotnet/maui",
+      "tags": [
+        "dotnet-maui",
+        "dotnet",
+        "maui",
+        "cross-platform",
+        "ios",
+        "android",
+        "macos",
+        "maccatalyst",
+        "windows",
+        "winui"
+      ],
+      "authors": [
+        "Microsoft"
+      ],
+      "owners": [
+        "dotnetframework",
+        "Microsoft",
+        "Xamarin"
+      ],
+      "totalDownloads": 354103,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "Template"
+        }
+      ],
+      "versions": [
+        {
+          "version": "11.0.0-preview.1.26107.1",
+          "downloads": 1732,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.1.26107.1.json"
+        },
+        {
+          "version": "11.0.0-preview.2.26152.10",
+          "downloads": 1971,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.2.26152.10.json"
+        },
+        {
+          "version": "11.0.0-preview.3.26203.7",
+          "downloads": 3756,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.3.26203.7.json"
+        },
+        {
+          "version": "11.0.0-preview.4.26230.3",
+          "downloads": 3235,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.4.26230.3.json"
+        },
+        {
+          "version": "11.0.0-preview.5.26304.4",
+          "downloads": 6381,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.5.26304.4.json"
+        },
+        {
+          "version": "11.0.0-preview.6.26360.8",
+          "downloads": 14178,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.6.26360.8.json"
+        },
+        {
+          "version": "11.0.0-preview.7.26406.9",
+          "downloads": 10687,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.7.26406.9.json"
+        },
+        {
+          "version": "11.0.0-rc.1.26451.6",
+          "downloads": 61927,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-rc.1.26451.6.json"
+        },
+        {
+          "version": "11.0.0-rc.2.26505.5",
+          "downloads": 27254,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-rc.2.26505.5.json"
+        },
+        {
+          "version": "11.0.0",
+          "downloads": 222420,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0.json"
+        },
+        {
+          "version": "11.0.10",
+          "downloads": 369,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.10.json"
+        },
+        {
+          "version": "11.0.20",
+          "downloads": 193,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.20.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.net.runtime.webassembly.templates/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.net.runtime.webassembly.templates/index.json",
@@ -138734,109 +138842,6 @@
           "version": "9.0.0-rc.1.24431.7",
           "downloads": 1036,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.net.runtime.webassembly.templates/9.0.0-rc.1.24431.7.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/index.json",
-      "id": "Microsoft.Maui.Templates.net11",
-      "version": "11.0.20",
-      "description": ".NET Multi-platform App UI (.NET MAUI) project and item templates.",
-      "summary": "",
-      "title": ".NET MAUI Templates",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.maui.templates.net11/11.0.20/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Microsoft.Maui.Templates.net11/11.0.20/license",
-      "projectUrl": "https://github.com/dotnet/maui",
-      "tags": [
-        "dotnet-maui",
-        "dotnet",
-        "maui",
-        "cross-platform",
-        "ios",
-        "android",
-        "macos",
-        "maccatalyst",
-        "windows",
-        "winui"
-      ],
-      "authors": [
-        "Microsoft"
-      ],
-      "owners": [
-        "dotnetframework",
-        "Microsoft",
-        "Xamarin"
-      ],
-      "totalDownloads": 354103,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "Template"
-        }
-      ],
-      "versions": [
-        {
-          "version": "11.0.0-preview.1.26107.1",
-          "downloads": 1732,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.1.26107.1.json"
-        },
-        {
-          "version": "11.0.0-preview.2.26152.10",
-          "downloads": 1971,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.2.26152.10.json"
-        },
-        {
-          "version": "11.0.0-preview.3.26203.7",
-          "downloads": 3756,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.3.26203.7.json"
-        },
-        {
-          "version": "11.0.0-preview.4.26230.3",
-          "downloads": 3235,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.4.26230.3.json"
-        },
-        {
-          "version": "11.0.0-preview.5.26304.4",
-          "downloads": 6381,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.5.26304.4.json"
-        },
-        {
-          "version": "11.0.0-preview.6.26360.8",
-          "downloads": 14178,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.6.26360.8.json"
-        },
-        {
-          "version": "11.0.0-preview.7.26406.9",
-          "downloads": 10687,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-preview.7.26406.9.json"
-        },
-        {
-          "version": "11.0.0-rc.1.26451.6",
-          "downloads": 61927,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-rc.1.26451.6.json"
-        },
-        {
-          "version": "11.0.0-rc.2.26505.5",
-          "downloads": 27254,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0-rc.2.26505.5.json"
-        },
-        {
-          "version": "11.0.0",
-          "downloads": 222420,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.0.json"
-        },
-        {
-          "version": "11.0.10",
-          "downloads": 369,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.10.json"
-        },
-        {
-          "version": "11.0.20",
-          "downloads": 193,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.maui.templates.net11/11.0.20.json"
         }
       ],
       "vulnerabilities": []
@@ -142393,12 +142398,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/kubeops.templates/index.json",
       "id": "KubeOps.Templates",
-      "version": "15.1.0-prerelease.7",
+      "version": "15.1.0-prerelease.8",
       "description": "dotnet new templates for KubeOps operator sdk.",
       "summary": "",
       "title": "KubeOps Templates",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/kubeops.templates/15.1.0-prerelease.7/icon",
-      "licenseUrl": "https://www.nuget.org/packages/KubeOps.Templates/15.1.0-prerelease.7/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/kubeops.templates/15.1.0-prerelease.8/icon",
+      "licenseUrl": "https://www.nuget.org/packages/KubeOps.Templates/15.1.0-prerelease.8/license",
       "projectUrl": "https://dotnet.github.io/dotnet-operator-sdk/",
       "tags": [
         "dotnet-new",
@@ -144411,6 +144416,11 @@
           "version": "15.1.0-prerelease.7",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/kubeops.templates/15.1.0-prerelease.7.json"
+        },
+        {
+          "version": "15.1.0-prerelease.8",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/kubeops.templates/15.1.0-prerelease.8.json"
         }
       ],
       "vulnerabilities": []
@@ -146078,7 +146088,7 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/tunit.templates/index.json",
       "id": "TUnit.Templates",
-      "version": "1.95.3",
+      "version": "1.95.7",
       "description": "Templates for getting started with TUnit",
       "summary": "",
       "title": "TUnit Templates",
@@ -148794,6 +148804,26 @@
           "version": "1.95.3",
           "downloads": 0,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/tunit.templates/1.95.3.json"
+        },
+        {
+          "version": "1.95.4",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/tunit.templates/1.95.4.json"
+        },
+        {
+          "version": "1.95.5",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/tunit.templates/1.95.5.json"
+        },
+        {
+          "version": "1.95.6",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/tunit.templates/1.95.6.json"
+        },
+        {
+          "version": "1.95.7",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/tunit.templates/1.95.7.json"
         }
       ],
       "vulnerabilities": []
@@ -162537,12 +162567,12 @@
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/bit.boilerplate/index.json",
       "id": "Bit.Boilerplate",
-      "version": "11.1.0",
+      "version": "11.2.0",
       "description": "A template for creating a full featured app using the bit platform products",
       "summary": "",
       "title": "bit Boilerplate",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/bit.boilerplate/11.1.0/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Bit.Boilerplate/11.1.0/license",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/bit.boilerplate/11.2.0/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Bit.Boilerplate/11.2.0/license",
       "projectUrl": "https://bitfabric.co/",
       "tags": [
         "bit",
@@ -164329,6 +164359,11 @@
           "version": "11.1.0",
           "downloads": 137,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/bit.boilerplate/11.1.0.json"
+        },
+        {
+          "version": "11.2.0",
+          "downloads": 0,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/bit.boilerplate/11.2.0.json"
         }
       ],
       "vulnerabilities": []
@@ -165909,6 +165944,729 @@
       "vulnerabilities": []
     },
     {
+      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/index.json",
+      "@type": "Package",
+      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/index.json",
+      "id": "Microsoft.EntityFrameworkCore.Templates",
+      "version": "11.0.1",
+      "description": "Entity Framework Core templates for dotnet-new.\n\n      Enables these commonly used templates:\n      ef-templates",
+      "summary": "",
+      "title": "Microsoft.EntityFrameworkCore.Templates",
+      "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.templates/11.0.1/icon",
+      "licenseUrl": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Templates/11.0.1/license",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "tags": [
+        "Entity",
+        "Framework",
+        "Core",
+        "entity-framework-core",
+        "EF",
+        "Data",
+        "O/RM",
+        "EntityFramework",
+        "EntityFrameworkCore",
+        "EFCore"
+      ],
+      "authors": [
+        "Microsoft"
+      ],
+      "owners": [
+        "aspnet",
+        "dotnetframework",
+        "Microsoft"
+      ],
+      "totalDownloads": 255371,
+      "verified": true,
+      "packageTypes": [
+        {
+          "name": "Template"
+        }
+      ],
+      "versions": [
+        {
+          "version": "7.0.0-rc.1.22426.7",
+          "downloads": 851,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.0-rc.1.22426.7.json"
+        },
+        {
+          "version": "7.0.0-rc.2.22472.11",
+          "downloads": 821,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.0-rc.2.22472.11.json"
+        },
+        {
+          "version": "7.0.0",
+          "downloads": 1913,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.0.json"
+        },
+        {
+          "version": "7.0.1",
+          "downloads": 1390,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.1.json"
+        },
+        {
+          "version": "7.0.2",
+          "downloads": 1475,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.2.json"
+        },
+        {
+          "version": "7.0.3",
+          "downloads": 1408,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.3.json"
+        },
+        {
+          "version": "7.0.4",
+          "downloads": 1530,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.4.json"
+        },
+        {
+          "version": "7.0.5",
+          "downloads": 1822,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.5.json"
+        },
+        {
+          "version": "7.0.7",
+          "downloads": 941,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.7.json"
+        },
+        {
+          "version": "7.0.8",
+          "downloads": 1167,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.8.json"
+        },
+        {
+          "version": "7.0.9",
+          "downloads": 1215,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.9.json"
+        },
+        {
+          "version": "7.0.10",
+          "downloads": 2230,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.10.json"
+        },
+        {
+          "version": "7.0.11",
+          "downloads": 1411,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.11.json"
+        },
+        {
+          "version": "7.0.12",
+          "downloads": 7208,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.12.json"
+        },
+        {
+          "version": "7.0.13",
+          "downloads": 1940,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.13.json"
+        },
+        {
+          "version": "7.0.14",
+          "downloads": 841,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.14.json"
+        },
+        {
+          "version": "7.0.15",
+          "downloads": 937,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.15.json"
+        },
+        {
+          "version": "7.0.16",
+          "downloads": 858,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.16.json"
+        },
+        {
+          "version": "7.0.17",
+          "downloads": 890,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.17.json"
+        },
+        {
+          "version": "7.0.18",
+          "downloads": 884,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.18.json"
+        },
+        {
+          "version": "7.0.19",
+          "downloads": 802,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.19.json"
+        },
+        {
+          "version": "7.0.20",
+          "downloads": 1000,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.20.json"
+        },
+        {
+          "version": "8.0.0-preview.1.23111.4",
+          "downloads": 739,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.1.23111.4.json"
+        },
+        {
+          "version": "8.0.0-preview.2.23128.3",
+          "downloads": 732,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.2.23128.3.json"
+        },
+        {
+          "version": "8.0.0-preview.3.23174.2",
+          "downloads": 730,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.3.23174.2.json"
+        },
+        {
+          "version": "8.0.0-preview.4.23259.3",
+          "downloads": 697,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.4.23259.3.json"
+        },
+        {
+          "version": "8.0.0-preview.5.23280.1",
+          "downloads": 719,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.5.23280.1.json"
+        },
+        {
+          "version": "8.0.0-preview.6.23329.4",
+          "downloads": 716,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.6.23329.4.json"
+        },
+        {
+          "version": "8.0.0-preview.7.23375.4",
+          "downloads": 721,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.7.23375.4.json"
+        },
+        {
+          "version": "8.0.0-rc.1.23419.6",
+          "downloads": 626,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-rc.1.23419.6.json"
+        },
+        {
+          "version": "8.0.0-rc.2.23480.1",
+          "downloads": 1446,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-rc.2.23480.1.json"
+        },
+        {
+          "version": "8.0.0",
+          "downloads": 4326,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0.json"
+        },
+        {
+          "version": "8.0.1",
+          "downloads": 2477,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.1.json"
+        },
+        {
+          "version": "8.0.2",
+          "downloads": 33065,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.2.json"
+        },
+        {
+          "version": "8.0.3",
+          "downloads": 1474,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.3.json"
+        },
+        {
+          "version": "8.0.4",
+          "downloads": 1551,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.4.json"
+        },
+        {
+          "version": "8.0.5",
+          "downloads": 1076,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.5.json"
+        },
+        {
+          "version": "8.0.6",
+          "downloads": 18888,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.6.json"
+        },
+        {
+          "version": "8.0.7",
+          "downloads": 1239,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.7.json"
+        },
+        {
+          "version": "8.0.8",
+          "downloads": 1992,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.8.json"
+        },
+        {
+          "version": "8.0.10",
+          "downloads": 2160,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.10.json"
+        },
+        {
+          "version": "8.0.11",
+          "downloads": 3266,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.11.json"
+        },
+        {
+          "version": "8.0.12",
+          "downloads": 934,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.12.json"
+        },
+        {
+          "version": "8.0.13",
+          "downloads": 799,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.13.json"
+        },
+        {
+          "version": "8.0.14",
+          "downloads": 907,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.14.json"
+        },
+        {
+          "version": "8.0.15",
+          "downloads": 950,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.15.json"
+        },
+        {
+          "version": "8.0.16",
+          "downloads": 959,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.16.json"
+        },
+        {
+          "version": "8.0.17",
+          "downloads": 908,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.17.json"
+        },
+        {
+          "version": "8.0.18",
+          "downloads": 792,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.18.json"
+        },
+        {
+          "version": "8.0.19",
+          "downloads": 846,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.19.json"
+        },
+        {
+          "version": "8.0.20",
+          "downloads": 771,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.20.json"
+        },
+        {
+          "version": "8.0.21",
+          "downloads": 728,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.21.json"
+        },
+        {
+          "version": "8.0.22",
+          "downloads": 795,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.22.json"
+        },
+        {
+          "version": "8.0.23",
+          "downloads": 559,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.23.json"
+        },
+        {
+          "version": "8.0.24",
+          "downloads": 535,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.24.json"
+        },
+        {
+          "version": "8.0.25",
+          "downloads": 492,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.25.json"
+        },
+        {
+          "version": "8.0.26",
+          "downloads": 463,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.26.json"
+        },
+        {
+          "version": "8.0.27",
+          "downloads": 454,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.27.json"
+        },
+        {
+          "version": "8.0.28",
+          "downloads": 396,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.28.json"
+        },
+        {
+          "version": "8.0.29",
+          "downloads": 353,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.29.json"
+        },
+        {
+          "version": "8.0.30",
+          "downloads": 314,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.30.json"
+        },
+        {
+          "version": "8.0.31",
+          "downloads": 287,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.31.json"
+        },
+        {
+          "version": "8.0.32",
+          "downloads": 225,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.32.json"
+        },
+        {
+          "version": "8.0.33",
+          "downloads": 186,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.33.json"
+        },
+        {
+          "version": "8.0.34",
+          "downloads": 188,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.34.json"
+        },
+        {
+          "version": "9.0.0-preview.1.24081.2",
+          "downloads": 1326,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.1.24081.2.json"
+        },
+        {
+          "version": "9.0.0-preview.2.24128.4",
+          "downloads": 806,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.2.24128.4.json"
+        },
+        {
+          "version": "9.0.0-preview.3.24172.4",
+          "downloads": 632,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.3.24172.4.json"
+        },
+        {
+          "version": "9.0.0-preview.4.24267.1",
+          "downloads": 808,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.4.24267.1.json"
+        },
+        {
+          "version": "9.0.0-preview.5.24306.3",
+          "downloads": 647,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.5.24306.3.json"
+        },
+        {
+          "version": "9.0.0-preview.6.24327.4",
+          "downloads": 604,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.6.24327.4.json"
+        },
+        {
+          "version": "9.0.0-preview.7.24405.3",
+          "downloads": 660,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.7.24405.3.json"
+        },
+        {
+          "version": "9.0.0-rc.1.24451.1",
+          "downloads": 642,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-rc.1.24451.1.json"
+        },
+        {
+          "version": "9.0.0-rc.2.24474.1",
+          "downloads": 662,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-rc.2.24474.1.json"
+        },
+        {
+          "version": "9.0.0",
+          "downloads": 6831,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0.json"
+        },
+        {
+          "version": "9.0.1",
+          "downloads": 1403,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.1.json"
+        },
+        {
+          "version": "9.0.2",
+          "downloads": 1797,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.2.json"
+        },
+        {
+          "version": "9.0.3",
+          "downloads": 2912,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.3.json"
+        },
+        {
+          "version": "9.0.4",
+          "downloads": 1631,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.4.json"
+        },
+        {
+          "version": "9.0.5",
+          "downloads": 2791,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.5.json"
+        },
+        {
+          "version": "9.0.6",
+          "downloads": 2801,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.6.json"
+        },
+        {
+          "version": "9.0.7",
+          "downloads": 3313,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.7.json"
+        },
+        {
+          "version": "9.0.8",
+          "downloads": 1828,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.8.json"
+        },
+        {
+          "version": "9.0.9",
+          "downloads": 1733,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.9.json"
+        },
+        {
+          "version": "9.0.10",
+          "downloads": 1316,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.10.json"
+        },
+        {
+          "version": "9.0.11",
+          "downloads": 845,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.11.json"
+        },
+        {
+          "version": "9.0.12",
+          "downloads": 555,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.12.json"
+        },
+        {
+          "version": "9.0.13",
+          "downloads": 522,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.13.json"
+        },
+        {
+          "version": "9.0.14",
+          "downloads": 488,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.14.json"
+        },
+        {
+          "version": "9.0.15",
+          "downloads": 1023,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.15.json"
+        },
+        {
+          "version": "9.0.16",
+          "downloads": 425,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.16.json"
+        },
+        {
+          "version": "9.0.17",
+          "downloads": 386,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.17.json"
+        },
+        {
+          "version": "9.0.18",
+          "downloads": 342,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.18.json"
+        },
+        {
+          "version": "9.0.19",
+          "downloads": 298,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.19.json"
+        },
+        {
+          "version": "9.0.20",
+          "downloads": 274,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.20.json"
+        },
+        {
+          "version": "9.0.21",
+          "downloads": 211,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.21.json"
+        },
+        {
+          "version": "9.0.22",
+          "downloads": 191,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.22.json"
+        },
+        {
+          "version": "9.0.23",
+          "downloads": 182,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.23.json"
+        },
+        {
+          "version": "10.0.0-preview.1.25081.1",
+          "downloads": 609,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.1.25081.1.json"
+        },
+        {
+          "version": "10.0.0-preview.2.25163.8",
+          "downloads": 700,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.2.25163.8.json"
+        },
+        {
+          "version": "10.0.0-preview.3.25171.6",
+          "downloads": 730,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.3.25171.6.json"
+        },
+        {
+          "version": "10.0.0-preview.4.25258.110",
+          "downloads": 794,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.4.25258.110.json"
+        },
+        {
+          "version": "10.0.0-preview.5.25277.114",
+          "downloads": 600,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.5.25277.114.json"
+        },
+        {
+          "version": "10.0.0-preview.6.25358.103",
+          "downloads": 648,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.6.25358.103.json"
+        },
+        {
+          "version": "10.0.0-preview.7.25380.108",
+          "downloads": 644,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.7.25380.108.json"
+        },
+        {
+          "version": "10.0.0-rc.1.25451.107",
+          "downloads": 616,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-rc.1.25451.107.json"
+        },
+        {
+          "version": "10.0.0-rc.2.25502.107",
+          "downloads": 593,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-rc.2.25502.107.json"
+        },
+        {
+          "version": "10.0.0",
+          "downloads": 44869,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0.json"
+        },
+        {
+          "version": "10.0.1",
+          "downloads": 3461,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.1.json"
+        },
+        {
+          "version": "10.0.2",
+          "downloads": 1716,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.2.json"
+        },
+        {
+          "version": "10.0.3",
+          "downloads": 1321,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.3.json"
+        },
+        {
+          "version": "10.0.4",
+          "downloads": 633,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.4.json"
+        },
+        {
+          "version": "10.0.5",
+          "downloads": 1909,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.5.json"
+        },
+        {
+          "version": "10.0.6",
+          "downloads": 1235,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.6.json"
+        },
+        {
+          "version": "10.0.7",
+          "downloads": 2220,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.7.json"
+        },
+        {
+          "version": "10.0.8",
+          "downloads": 3114,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.8.json"
+        },
+        {
+          "version": "10.0.9",
+          "downloads": 4702,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.9.json"
+        },
+        {
+          "version": "10.0.10",
+          "downloads": 2703,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.10.json"
+        },
+        {
+          "version": "10.0.11",
+          "downloads": 2341,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.11.json"
+        },
+        {
+          "version": "10.0.12",
+          "downloads": 2895,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.12.json"
+        },
+        {
+          "version": "10.0.13",
+          "downloads": 1516,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.13.json"
+        },
+        {
+          "version": "10.0.14",
+          "downloads": 1015,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.14.json"
+        },
+        {
+          "version": "10.0.15",
+          "downloads": 660,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.15.json"
+        },
+        {
+          "version": "10.0.16",
+          "downloads": 188,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.16.json"
+        },
+        {
+          "version": "11.0.0-preview.1.26104.118",
+          "downloads": 404,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.1.26104.118.json"
+        },
+        {
+          "version": "11.0.0-preview.2.26159.112",
+          "downloads": 393,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.2.26159.112.json"
+        },
+        {
+          "version": "11.0.0-preview.3.26207.106",
+          "downloads": 347,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.3.26207.106.json"
+        },
+        {
+          "version": "11.0.0-preview.4.26230.115",
+          "downloads": 338,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.4.26230.115.json"
+        },
+        {
+          "version": "11.0.0-preview.5.26302.115",
+          "downloads": 304,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.5.26302.115.json"
+        },
+        {
+          "version": "11.0.0-preview.6.26359.118",
+          "downloads": 268,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.6.26359.118.json"
+        },
+        {
+          "version": "11.0.0-preview.7.26381.103",
+          "downloads": 224,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.7.26381.103.json"
+        },
+        {
+          "version": "11.0.0-rc.1.26425.128",
+          "downloads": 328,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-rc.1.26425.128.json"
+        },
+        {
+          "version": "11.0.0-rc.2.26504.105",
+          "downloads": 135,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-rc.2.26504.105.json"
+        },
+        {
+          "version": "11.0.0-rc.3.26522.148",
+          "downloads": 159,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-rc.3.26522.148.json"
+        },
+        {
+          "version": "11.0.0",
+          "downloads": 2252,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0.json"
+        },
+        {
+          "version": "11.0.1",
+          "downloads": 887,
+          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.1.json"
+        }
+      ],
+      "vulnerabilities": []
+    },
+    {
       "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aksio.templates/index.json",
       "@type": "Package",
       "registration": "https://api.nuget.org/v3/registration5-gz-semver2/aksio.templates/index.json",
@@ -167058,729 +167816,6 @@
           "version": "7.4.2",
           "downloads": 1987,
           "@id": "https://api.nuget.org/v3/registration5-gz-semver2/aksio.templates/7.4.2.json"
-        }
-      ],
-      "vulnerabilities": []
-    },
-    {
-      "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/index.json",
-      "@type": "Package",
-      "registration": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/index.json",
-      "id": "Microsoft.EntityFrameworkCore.Templates",
-      "version": "11.0.1",
-      "description": "Entity Framework Core templates for dotnet-new.\n\n      Enables these commonly used templates:\n      ef-templates",
-      "summary": "",
-      "title": "Microsoft.EntityFrameworkCore.Templates",
-      "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.templates/11.0.1/icon",
-      "licenseUrl": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Templates/11.0.1/license",
-      "projectUrl": "https://docs.microsoft.com/ef/core/",
-      "tags": [
-        "Entity",
-        "Framework",
-        "Core",
-        "entity-framework-core",
-        "EF",
-        "Data",
-        "O/RM",
-        "EntityFramework",
-        "EntityFrameworkCore",
-        "EFCore"
-      ],
-      "authors": [
-        "Microsoft"
-      ],
-      "owners": [
-        "aspnet",
-        "dotnetframework",
-        "Microsoft"
-      ],
-      "totalDownloads": 255371,
-      "verified": true,
-      "packageTypes": [
-        {
-          "name": "Template"
-        }
-      ],
-      "versions": [
-        {
-          "version": "7.0.0-rc.1.22426.7",
-          "downloads": 851,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.0-rc.1.22426.7.json"
-        },
-        {
-          "version": "7.0.0-rc.2.22472.11",
-          "downloads": 821,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.0-rc.2.22472.11.json"
-        },
-        {
-          "version": "7.0.0",
-          "downloads": 1913,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.0.json"
-        },
-        {
-          "version": "7.0.1",
-          "downloads": 1390,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.1.json"
-        },
-        {
-          "version": "7.0.2",
-          "downloads": 1475,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.2.json"
-        },
-        {
-          "version": "7.0.3",
-          "downloads": 1408,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.3.json"
-        },
-        {
-          "version": "7.0.4",
-          "downloads": 1530,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.4.json"
-        },
-        {
-          "version": "7.0.5",
-          "downloads": 1822,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.5.json"
-        },
-        {
-          "version": "7.0.7",
-          "downloads": 941,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.7.json"
-        },
-        {
-          "version": "7.0.8",
-          "downloads": 1167,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.8.json"
-        },
-        {
-          "version": "7.0.9",
-          "downloads": 1215,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.9.json"
-        },
-        {
-          "version": "7.0.10",
-          "downloads": 2230,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.10.json"
-        },
-        {
-          "version": "7.0.11",
-          "downloads": 1411,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.11.json"
-        },
-        {
-          "version": "7.0.12",
-          "downloads": 7208,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.12.json"
-        },
-        {
-          "version": "7.0.13",
-          "downloads": 1940,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.13.json"
-        },
-        {
-          "version": "7.0.14",
-          "downloads": 841,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.14.json"
-        },
-        {
-          "version": "7.0.15",
-          "downloads": 937,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.15.json"
-        },
-        {
-          "version": "7.0.16",
-          "downloads": 858,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.16.json"
-        },
-        {
-          "version": "7.0.17",
-          "downloads": 890,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.17.json"
-        },
-        {
-          "version": "7.0.18",
-          "downloads": 884,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.18.json"
-        },
-        {
-          "version": "7.0.19",
-          "downloads": 802,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.19.json"
-        },
-        {
-          "version": "7.0.20",
-          "downloads": 1000,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/7.0.20.json"
-        },
-        {
-          "version": "8.0.0-preview.1.23111.4",
-          "downloads": 739,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.1.23111.4.json"
-        },
-        {
-          "version": "8.0.0-preview.2.23128.3",
-          "downloads": 732,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.2.23128.3.json"
-        },
-        {
-          "version": "8.0.0-preview.3.23174.2",
-          "downloads": 730,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.3.23174.2.json"
-        },
-        {
-          "version": "8.0.0-preview.4.23259.3",
-          "downloads": 697,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.4.23259.3.json"
-        },
-        {
-          "version": "8.0.0-preview.5.23280.1",
-          "downloads": 719,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.5.23280.1.json"
-        },
-        {
-          "version": "8.0.0-preview.6.23329.4",
-          "downloads": 716,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.6.23329.4.json"
-        },
-        {
-          "version": "8.0.0-preview.7.23375.4",
-          "downloads": 721,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-preview.7.23375.4.json"
-        },
-        {
-          "version": "8.0.0-rc.1.23419.6",
-          "downloads": 626,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-rc.1.23419.6.json"
-        },
-        {
-          "version": "8.0.0-rc.2.23480.1",
-          "downloads": 1446,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0-rc.2.23480.1.json"
-        },
-        {
-          "version": "8.0.0",
-          "downloads": 4326,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.0.json"
-        },
-        {
-          "version": "8.0.1",
-          "downloads": 2477,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.1.json"
-        },
-        {
-          "version": "8.0.2",
-          "downloads": 33065,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.2.json"
-        },
-        {
-          "version": "8.0.3",
-          "downloads": 1474,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.3.json"
-        },
-        {
-          "version": "8.0.4",
-          "downloads": 1551,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.4.json"
-        },
-        {
-          "version": "8.0.5",
-          "downloads": 1076,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.5.json"
-        },
-        {
-          "version": "8.0.6",
-          "downloads": 18888,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.6.json"
-        },
-        {
-          "version": "8.0.7",
-          "downloads": 1239,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.7.json"
-        },
-        {
-          "version": "8.0.8",
-          "downloads": 1992,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.8.json"
-        },
-        {
-          "version": "8.0.10",
-          "downloads": 2160,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.10.json"
-        },
-        {
-          "version": "8.0.11",
-          "downloads": 3266,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.11.json"
-        },
-        {
-          "version": "8.0.12",
-          "downloads": 934,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.12.json"
-        },
-        {
-          "version": "8.0.13",
-          "downloads": 799,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.13.json"
-        },
-        {
-          "version": "8.0.14",
-          "downloads": 907,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.14.json"
-        },
-        {
-          "version": "8.0.15",
-          "downloads": 950,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.15.json"
-        },
-        {
-          "version": "8.0.16",
-          "downloads": 959,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.16.json"
-        },
-        {
-          "version": "8.0.17",
-          "downloads": 908,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.17.json"
-        },
-        {
-          "version": "8.0.18",
-          "downloads": 792,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.18.json"
-        },
-        {
-          "version": "8.0.19",
-          "downloads": 846,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.19.json"
-        },
-        {
-          "version": "8.0.20",
-          "downloads": 771,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.20.json"
-        },
-        {
-          "version": "8.0.21",
-          "downloads": 728,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.21.json"
-        },
-        {
-          "version": "8.0.22",
-          "downloads": 795,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.22.json"
-        },
-        {
-          "version": "8.0.23",
-          "downloads": 559,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.23.json"
-        },
-        {
-          "version": "8.0.24",
-          "downloads": 535,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.24.json"
-        },
-        {
-          "version": "8.0.25",
-          "downloads": 492,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.25.json"
-        },
-        {
-          "version": "8.0.26",
-          "downloads": 463,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.26.json"
-        },
-        {
-          "version": "8.0.27",
-          "downloads": 454,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.27.json"
-        },
-        {
-          "version": "8.0.28",
-          "downloads": 396,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.28.json"
-        },
-        {
-          "version": "8.0.29",
-          "downloads": 353,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.29.json"
-        },
-        {
-          "version": "8.0.30",
-          "downloads": 314,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.30.json"
-        },
-        {
-          "version": "8.0.31",
-          "downloads": 287,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.31.json"
-        },
-        {
-          "version": "8.0.32",
-          "downloads": 225,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.32.json"
-        },
-        {
-          "version": "8.0.33",
-          "downloads": 186,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.33.json"
-        },
-        {
-          "version": "8.0.34",
-          "downloads": 188,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/8.0.34.json"
-        },
-        {
-          "version": "9.0.0-preview.1.24081.2",
-          "downloads": 1326,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.1.24081.2.json"
-        },
-        {
-          "version": "9.0.0-preview.2.24128.4",
-          "downloads": 806,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.2.24128.4.json"
-        },
-        {
-          "version": "9.0.0-preview.3.24172.4",
-          "downloads": 632,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.3.24172.4.json"
-        },
-        {
-          "version": "9.0.0-preview.4.24267.1",
-          "downloads": 808,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.4.24267.1.json"
-        },
-        {
-          "version": "9.0.0-preview.5.24306.3",
-          "downloads": 647,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.5.24306.3.json"
-        },
-        {
-          "version": "9.0.0-preview.6.24327.4",
-          "downloads": 604,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.6.24327.4.json"
-        },
-        {
-          "version": "9.0.0-preview.7.24405.3",
-          "downloads": 660,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-preview.7.24405.3.json"
-        },
-        {
-          "version": "9.0.0-rc.1.24451.1",
-          "downloads": 642,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-rc.1.24451.1.json"
-        },
-        {
-          "version": "9.0.0-rc.2.24474.1",
-          "downloads": 662,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0-rc.2.24474.1.json"
-        },
-        {
-          "version": "9.0.0",
-          "downloads": 6831,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.0.json"
-        },
-        {
-          "version": "9.0.1",
-          "downloads": 1403,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.1.json"
-        },
-        {
-          "version": "9.0.2",
-          "downloads": 1797,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.2.json"
-        },
-        {
-          "version": "9.0.3",
-          "downloads": 2912,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.3.json"
-        },
-        {
-          "version": "9.0.4",
-          "downloads": 1631,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.4.json"
-        },
-        {
-          "version": "9.0.5",
-          "downloads": 2791,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.5.json"
-        },
-        {
-          "version": "9.0.6",
-          "downloads": 2801,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.6.json"
-        },
-        {
-          "version": "9.0.7",
-          "downloads": 3313,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.7.json"
-        },
-        {
-          "version": "9.0.8",
-          "downloads": 1828,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.8.json"
-        },
-        {
-          "version": "9.0.9",
-          "downloads": 1733,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.9.json"
-        },
-        {
-          "version": "9.0.10",
-          "downloads": 1316,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.10.json"
-        },
-        {
-          "version": "9.0.11",
-          "downloads": 845,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.11.json"
-        },
-        {
-          "version": "9.0.12",
-          "downloads": 555,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.12.json"
-        },
-        {
-          "version": "9.0.13",
-          "downloads": 522,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.13.json"
-        },
-        {
-          "version": "9.0.14",
-          "downloads": 488,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.14.json"
-        },
-        {
-          "version": "9.0.15",
-          "downloads": 1023,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.15.json"
-        },
-        {
-          "version": "9.0.16",
-          "downloads": 425,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.16.json"
-        },
-        {
-          "version": "9.0.17",
-          "downloads": 386,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.17.json"
-        },
-        {
-          "version": "9.0.18",
-          "downloads": 342,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.18.json"
-        },
-        {
-          "version": "9.0.19",
-          "downloads": 298,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.19.json"
-        },
-        {
-          "version": "9.0.20",
-          "downloads": 274,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.20.json"
-        },
-        {
-          "version": "9.0.21",
-          "downloads": 211,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.21.json"
-        },
-        {
-          "version": "9.0.22",
-          "downloads": 191,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.22.json"
-        },
-        {
-          "version": "9.0.23",
-          "downloads": 182,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/9.0.23.json"
-        },
-        {
-          "version": "10.0.0-preview.1.25081.1",
-          "downloads": 609,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.1.25081.1.json"
-        },
-        {
-          "version": "10.0.0-preview.2.25163.8",
-          "downloads": 700,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.2.25163.8.json"
-        },
-        {
-          "version": "10.0.0-preview.3.25171.6",
-          "downloads": 730,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.3.25171.6.json"
-        },
-        {
-          "version": "10.0.0-preview.4.25258.110",
-          "downloads": 794,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.4.25258.110.json"
-        },
-        {
-          "version": "10.0.0-preview.5.25277.114",
-          "downloads": 600,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.5.25277.114.json"
-        },
-        {
-          "version": "10.0.0-preview.6.25358.103",
-          "downloads": 648,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.6.25358.103.json"
-        },
-        {
-          "version": "10.0.0-preview.7.25380.108",
-          "downloads": 644,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-preview.7.25380.108.json"
-        },
-        {
-          "version": "10.0.0-rc.1.25451.107",
-          "downloads": 616,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-rc.1.25451.107.json"
-        },
-        {
-          "version": "10.0.0-rc.2.25502.107",
-          "downloads": 593,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0-rc.2.25502.107.json"
-        },
-        {
-          "version": "10.0.0",
-          "downloads": 44869,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.0.json"
-        },
-        {
-          "version": "10.0.1",
-          "downloads": 3461,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.1.json"
-        },
-        {
-          "version": "10.0.2",
-          "downloads": 1716,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.2.json"
-        },
-        {
-          "version": "10.0.3",
-          "downloads": 1321,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.3.json"
-        },
-        {
-          "version": "10.0.4",
-          "downloads": 633,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.4.json"
-        },
-        {
-          "version": "10.0.5",
-          "downloads": 1909,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.5.json"
-        },
-        {
-          "version": "10.0.6",
-          "downloads": 1235,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.6.json"
-        },
-        {
-          "version": "10.0.7",
-          "downloads": 2220,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.7.json"
-        },
-        {
-          "version": "10.0.8",
-          "downloads": 3114,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.8.json"
-        },
-        {
-          "version": "10.0.9",
-          "downloads": 4702,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.9.json"
-        },
-        {
-          "version": "10.0.10",
-          "downloads": 2703,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.10.json"
-        },
-        {
-          "version": "10.0.11",
-          "downloads": 2341,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.11.json"
-        },
-        {
-          "version": "10.0.12",
-          "downloads": 2895,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.12.json"
-        },
-        {
-          "version": "10.0.13",
-          "downloads": 1516,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.13.json"
-        },
-        {
-          "version": "10.0.14",
-          "downloads": 1015,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.14.json"
-        },
-        {
-          "version": "10.0.15",
-          "downloads": 660,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.15.json"
-        },
-        {
-          "version": "10.0.16",
-          "downloads": 188,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/10.0.16.json"
-        },
-        {
-          "version": "11.0.0-preview.1.26104.118",
-          "downloads": 404,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.1.26104.118.json"
-        },
-        {
-          "version": "11.0.0-preview.2.26159.112",
-          "downloads": 393,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.2.26159.112.json"
-        },
-        {
-          "version": "11.0.0-preview.3.26207.106",
-          "downloads": 347,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.3.26207.106.json"
-        },
-        {
-          "version": "11.0.0-preview.4.26230.115",
-          "downloads": 338,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.4.26230.115.json"
-        },
-        {
-          "version": "11.0.0-preview.5.26302.115",
-          "downloads": 304,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.5.26302.115.json"
-        },
-        {
-          "version": "11.0.0-preview.6.26359.118",
-          "downloads": 268,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.6.26359.118.json"
-        },
-        {
-          "version": "11.0.0-preview.7.26381.103",
-          "downloads": 224,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-preview.7.26381.103.json"
-        },
-        {
-          "version": "11.0.0-rc.1.26425.128",
-          "downloads": 328,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-rc.1.26425.128.json"
-        },
-        {
-          "version": "11.0.0-rc.2.26504.105",
-          "downloads": 135,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-rc.2.26504.105.json"
-        },
-        {
-          "version": "11.0.0-rc.3.26522.148",
-          "downloads": 159,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0-rc.3.26522.148.json"
-        },
-        {
-          "version": "11.0.0",
-          "downloads": 2252,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.0.json"
-        },
-        {
-          "version": "11.0.1",
-          "downloads": 887,
-          "@id": "https://api.nuget.org/v3/registration5-gz-semver2/microsoft.entityframeworkcore.templates/11.0.1.json"
         }
       ],
       "vulnerabilities": []
